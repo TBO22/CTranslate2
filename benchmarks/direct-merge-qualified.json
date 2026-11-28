@@ -1,0 +1,324 @@
+{
+  "candidate_commit": "ae6f3ccf86ae0a33c6e4bb68de8f9989f206cf56",
+  "source_ci": "https://github.com/TBO22/CTranslate2/actions/runs/46172175449",
+  "model": "jordimas/t5gemma-2-270m-270m",
+  "model_revision": "dfb6d0d619d8e6d42f279a6197abb90dec0137c1",
+  "model_sha256": "362e1f161a9a373bc2aae34ab3816263f7cbc698b15b7229f0640c8040fedfa4",
+  "inputs_sha256": "f7c6e5df571f7861cdc6568f041fb836ac21b15d913dbb08e400276b9175fa7f",
+  "squad_revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+  "squad_seed": 42,
+  "examples": 50,
+  "max_input_length": 512,
+  "observed_input_length_range": [
+    50,
+    348
+  ],
+  "warmup_examples": 8,
+  "fresh_process_per_measurement": true,
+  "probe_loaded": false,
+  "compute_type": "int8_float32",
+  "threads": 2,
+  "beam_size": 2,
+  "sampling_topk": 1,
+  "max_output_length": 64,
+  "paired_repeats": 3,
+  "notes": [
+    "Each comparison runs both versions on one Intel host. Different rows use separate allocations; absolute rates do not rank backends.",
+    "Fixed mode disables EOS and returns 3200 tokens. Natural comparisons against 4.9.1 have different output tokens; direct comparisons against the unpatched masking runtime preserve exact tokens.",
+    "These fresh-process benchmark workers match the gate warm-up selection; the full upstream release gate still requires CI."
+  ],
+  "comparisons": [
+    {
+      "run": 46175461814,
+      "url": "https://github.com/TBO22/CTranslate2/actions/runs/46175461814",
+      "attempt": 1,
+      "hardware": "Intel(R) Xeon(R) 6975P-C",
+      "mode": "fixed",
+      "backend": "mkl-packed",
+      "comparison": "unpatched masking runtime vs candidate",
+      "tokens_identical": true,
+      "labels": {
+        "baseline": {
+          "wall_ns": 66008675971,
+          "tokens_per_second": 48.47847579015031,
+          "output_tokens": 3200,
+          "resource_usage": {
+            "minor_faults": 18784062,
+            "major_faults": 0,
+            "user_cpu_seconds": 93.964765,
+            "system_cpu_seconds": 30.170538999999998,
+            "voluntary_switches": 2678,
+            "involuntary_switches": 418
+          },
+          "wall_seconds_samples": [
+            66.008675971,
+            67.399768208,
+            65.027247124
+          ],
+          "tps_samples": [
+            48.47847579015031,
+            47.477908086042596,
+            49.210141002862116
+          ],
+          "output_sha256": "bbf4de7c0aa710485d41b6c388440304c69a9224f68efed04c221e913678f90d"
+        },
+        "candidate": {
+          "wall_ns": 33486714596,
+          "tokens_per_second": 95.56028528347302,
+          "output_tokens": 3200,
+          "resource_usage": {
+            "minor_faults": 2183484,
+            "major_faults": 0,
+            "user_cpu_seconds": 63.270584,
+            "system_cpu_seconds": 3.6215269999999986,
+            "voluntary_switches": 298,
+            "involuntary_switches": 214
+          },
+          "wall_seconds_samples": [
+            33.486714596,
+            34.024618048,
+            33.172316983
+          ],
+          "tps_samples": [
+            95.56028528347302,
+            94.04954951986886,
+            96.46597799122448
+          ],
+          "output_sha256": "bbf4de7c0aa710485d41b6c388440304c69a9224f68efed04c221e913678f90d"
+        }
+      },
+      "relative_change_percent": {
+        "wall_ns": -49.2692224114419,
+        "tokens_per_second": 97.11899709290907
+      },
+      "paired_wall_change_percent": [
+        -49.2692224114419,
+        -49.518197239198436,
+        -48.987050121091634
+      ],
+      "native_sha256": {
+        "baseline": "089e29a7751fd414a9a83a71978cf6277215d9b5015d0780c74aa2b7b8d708c0",
+        "candidate": "70d45de6629ab64531b9852e9a20b4d38993390487920efb434e2dfc1232a1e6"
+      }
+    },
+    {
+      "run": 46175491431,
+      "url": "https://github.com/TBO22/CTranslate2/actions/runs/46175491431",
+      "attempt": 4,
+      "hardware": "Intel(R) Xeon(R) 6975P-C",
+      "mode": "natural",
+      "backend": "mkl-packed",
+      "comparison": "unpatched masking runtime vs candidate",
+      "tokens_identical": true,
+      "labels": {
+        "baseline": {
+          "wall_ns": 62828420260,
+          "tokens_per_second": 47.144269866128894,
+          "output_tokens": 2962,
+          "resource_usage": {
+            "minor_faults": 17890559,
+            "major_faults": 0,
+            "user_cpu_seconds": 89.36708899999999,
+            "system_cpu_seconds": 28.412864000000003,
+            "voluntary_switches": 2471,
+            "involuntary_switches": 399
+          },
+          "wall_seconds_samples": [
+            59.555894222,
+            62.82842026,
+            62.891297989
+          ],
+          "tps_samples": [
+            49.73479180681724,
+            47.144269866128894,
+            47.09713576778251
+          ],
+          "output_sha256": "5d7dc8f3bb5fb3628603adee51df091f196594a51d0696d2d14fa82989631ec4"
+        },
+        "candidate": {
+          "wall_ns": 30499360476,
+          "tokens_per_second": 97.11679044322267,
+          "output_tokens": 2962,
+          "resource_usage": {
+            "minor_faults": 700854,
+            "major_faults": 0,
+            "user_cpu_seconds": 59.694858,
+            "system_cpu_seconds": 1.2804700000000002,
+            "voluntary_switches": 309,
+            "involuntary_switches": 224
+          },
+          "wall_seconds_samples": [
+            30.469839535,
+            30.499360476,
+            30.690503674
+          ],
+          "tps_samples": [
+            97.21088280092907,
+            97.11679044322267,
+            96.51193839836883
+          ],
+          "output_sha256": "5d7dc8f3bb5fb3628603adee51df091f196594a51d0696d2d14fa82989631ec4"
+        }
+      },
+      "relative_change_percent": {
+        "wall_ns": -51.45610800051015,
+        "tokens_per_second": 105.9991399145559
+      },
+      "paired_wall_change_percent": [
+        -48.8382469392183,
+        -51.45610800051015,
+        -51.20071511424693
+      ],
+      "native_sha256": {
+        "baseline": "089e29a7751fd414a9a83a71978cf6277215d9b5015d0780c74aa2b7b8d708c0",
+        "candidate": "70d45de6629ab64531b9852e9a20b4d38993390487920efb434e2dfc1232a1e6"
+      }
+    },
+    {
+      "run": 46175465429,
+      "url": "https://github.com/TBO22/CTranslate2/actions/runs/46175465429",
+      "attempt": 2,
+      "hardware": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "mode": "natural",
+      "backend": "mkl-packed",
+      "comparison": "4.9.1 vs candidate",
+      "tokens_identical": false,
+      "labels": {
+        "baseline": {
+          "wall_ns": 43677713716,
+          "tokens_per_second": 66.60147137999984,
+          "output_tokens": 2909,
+          "resource_usage": {
+            "minor_faults": 4608532,
+            "major_faults": 0,
+            "user_cpu_seconds": 78.627475,
+            "system_cpu_seconds": 7.913145,
+            "voluntary_switches": 999,
+            "involuntary_switches": 375
+          },
+          "wall_seconds_samples": [
+            44.9048856,
+            43.677713716,
+            43.126477536
+          ],
+          "tps_samples": [
+            64.78136980266575,
+            66.60147137999984,
+            67.452761417199
+          ],
+          "output_sha256": "b23f90956ff9e85c60a24d9ac7e2df13913d7f24f0461b3293473e24c00f46ad"
+        },
+        "candidate": {
+          "wall_ns": 27689344096,
+          "tokens_per_second": 106.97255918127328,
+          "output_tokens": 2962,
+          "resource_usage": {
+            "minor_faults": 700855,
+            "major_faults": 0,
+            "user_cpu_seconds": 53.995184,
+            "system_cpu_seconds": 1.3670359999999997,
+            "voluntary_switches": 318,
+            "involuntary_switches": 451
+          },
+          "wall_seconds_samples": [
+            27.987891953,
+            27.681364888,
+            27.689344096
+          ],
+          "tps_samples": [
+            105.83147901864419,
+            107.00339423234296,
+            106.97255918127328
+          ],
+          "output_sha256": "5d7dc8f3bb5fb3628603adee51df091f196594a51d0696d2d14fa82989631ec4"
+        }
+      },
+      "relative_change_percent": {
+        "wall_ns": -36.60532628598448,
+        "tokens_per_second": 60.61590977612654
+      },
+      "paired_wall_change_percent": [
+        -37.67294676506202,
+        -36.62359465976404,
+        -35.79502505650686
+      ],
+      "native_sha256": {
+        "baseline": "affabfb12e133b0e466f5168463169b444992500fec8529bf6ef79617c320623",
+        "candidate": "70d45de6629ab64531b9852e9a20b4d38993390487920efb434e2dfc1232a1e6"
+      }
+    },
+    {
+      "run": 46175469340,
+      "url": "https://github.com/TBO22/CTranslate2/actions/runs/46175469340",
+      "attempt": 1,
+      "hardware": "Intel(R) Xeon(R) 6975P-C",
+      "mode": "fixed",
+      "backend": "dnnl",
+      "comparison": "4.9.1 vs candidate",
+      "tokens_identical": false,
+      "labels": {
+        "baseline": {
+          "wall_ns": 79467861030,
+          "tokens_per_second": 40.26785116050833,
+          "output_tokens": 3200,
+          "resource_usage": {
+            "minor_faults": 24491667,
+            "major_faults": 0,
+            "user_cpu_seconds": 107.741818,
+            "system_cpu_seconds": 39.84065400000001,
+            "voluntary_switches": 4493,
+            "involuntary_switches": 526
+          },
+          "wall_seconds_samples": [
+            79.46786103,
+            76.517760422,
+            80.158732634
+          ],
+          "tps_samples": [
+            40.26785116050833,
+            41.820356246076855,
+            39.92079084646971
+          ],
+          "output_sha256": "76e871364aae5d26ad2785c01a4018e3bfe957a1188f0070f716975b232082f1"
+        },
+        "candidate": {
+          "wall_ns": 38232285315,
+          "tokens_per_second": 83.6988941057237,
+          "output_tokens": 3200,
+          "resource_usage": {
+            "minor_faults": 2022449,
+            "major_faults": 0,
+            "user_cpu_seconds": 73.012765,
+            "system_cpu_seconds": 3.3245769999999997,
+            "voluntary_switches": 1105,
+            "involuntary_switches": 253
+          },
+          "wall_seconds_samples": [
+            38.232285315,
+            37.99191479,
+            39.070820385
+          ],
+          "tps_samples": [
+            83.6988941057237,
+            84.22844749173538,
+            81.90255460385823
+          ],
+          "output_sha256": "0bcfac3f0602b4d8781a896d86c06eabebdc40f2e4df78b0c4ad9868454ea3ed"
+        }
+      },
+      "relative_change_percent": {
+        "wall_ns": -51.88962579404661,
+        "tokens_per_second": 107.85537766119803
+      },
+      "paired_wall_change_percent": [
+        -51.88962579404661,
+        -50.34889340661262,
+        -51.25818597532593
+      ],
+      "native_sha256": {
+        "baseline": "affabfb12e133b0e466f5168463169b444992500fec8529bf6ef79617c320623",
+        "candidate": "70d45de6629ab64531b9852e9a20b4d38993390487920efb434e2dfc1232a1e6"
+      }
+    }
+  ]
+}

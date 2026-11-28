@@ -72,6 +72,36 @@ identify this comparison and require identical token output between conditions.
 
 ## Current execution status
 
+The direct-copy replacement at `ae6f3ccf` passed four bare Intel qualifications
+and is pushed to PR #2175. Three paired repeats per comparison use 50 pinned
+prompts, the same candidate-converted model, two threads, `int8_float32`, beam
+size two, maximum output length 64, fresh processes and an eight-example warm-up.
+The probe library is not loaded.
+
+| Baseline | Backend and mode | Before tokens/s | Fixed tokens/s | Change |
+| --- | --- | ---: | ---: | ---: |
+| Unpatched masking PR | MKL, fixed 64 | 48.478 | 95.560 | +97.12% |
+| Unpatched masking PR | MKL, natural | 47.144 | 97.117 | +106.00% |
+| Published 4.9.1 | MKL, natural | 66.601 | 106.973 | +60.62% |
+| Published 4.9.1 | oneDNN, fixed 64 | 40.268 | 83.699 | +107.86% |
+
+Both direct PR comparisons preserve exact tokens in every repeat: 3,200 in
+fixed mode and 2,962 with natural stopping. Fixed request latency drops from
+66.009 to 33.487 seconds; natural latency drops from 62.828 to 30.499 seconds.
+Fixed minor faults fall from 18,784,062 to 2,183,484, with zero major faults.
+
+Different rows use separate Intel allocations; absolute rates do not rank
+backends. Natural output counts against 4.9.1 differ (2,909 versus 2,962), so
+that row is not a pure fixed-work comparison. The unpatched PR comparisons
+isolate the copy change with identical tokens. The full upstream release gate
+is rerunning; these measurements do not pre-claim its result.
+
+[Paired samples, hashes and run links](benchmarks/direct-merge-qualified.json)
+are retained here, with raw hypotheses, prompts, logs and provenance in the
+linked Actions artifacts. No model weights or raw corpus are committed.
+
+### Investigation history
+
 Linux timing, operator and page-fault probes have completed on Intel. Six paired
 packed-MKL fixed-work measurements reproduced an 11.02% throughput drop; the new
 mask itself took only 4.196 ms for the complete request. A further copy breakdown
@@ -95,8 +125,8 @@ reproducibility and was not pushed to PR #2175. The replacement candidate,
 the final merged CPU beam buffer, avoiding the intermediate Tile allocation
 and duplicate copy. Masks and softmax are unchanged. CPU, Metal and focused
 Python tests pass; 42 small-model FP32/INT8 requests match unpatched tokens,
-logits and scores bit for bit. Its exact standard wheel and repeated bare
-Intel inference still require qualification. No speedup is claimed yet.
+logits and scores bit for bit. Its standard Linux wheel and repeated bare
+Intel inference have now passed qualification as recorded above.
 The standalone 50-example natural-stopping run and focused profiles completed;
 the initial full backend matrices were interrupted deliberately to save partial
 results before timeout and must not be reported as completed CI qualification.
