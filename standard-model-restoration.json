@@ -1,0 +1,14 @@
+[
+  {
+    "model": "mps-llm-artifacts/2176-precision-refresh/model-float32/model.bin",
+    "sha256": "362e1f161a9a373bc2aae34ab3816263f7cbc698b15b7229f0640c8040fedfa4",
+    "encoder_scale": 25.25,
+    "byte_identical_to_original_standard_conversion": true
+  },
+  {
+    "model": "mps-llm-artifacts/2176-precision-refresh/model-float16/model.bin",
+    "sha256": "91bfe9e9d3d7d418488b15becb82a5d0bfc7ba817f68c001f54122636bce782c",
+    "encoder_scale": 25.25,
+    "byte_identical_to_original_standard_conversion": true
+  }
+]

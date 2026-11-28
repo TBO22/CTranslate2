@@ -1,0 +1,68 @@
+{
+  "upstream": "af9cb4e85b0a25f9e8fcf743fca1d3675be4cb3f",
+  "precision_original": "a3aa3f8eab51b0110b90526f03030adec9c299ae",
+  "refreshed_precision": "fbeb9784990b0a8ba7b5a4edb43c422c0128c031",
+  "corrected_masking": "ae6f3ccf86ae0a33c6e4bb68de8f9989f206cf56",
+  "integration": "3d134b9e4b0433513cea39ae40bc6c26deaf861e",
+  "source_revision": "dfb6d0d619d8e6d42f279a6197abb90dec0137c1",
+  "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "hardware": {
+    "chip": "Apple M1",
+    "cpu_cores": 8,
+    "gpu_cores": 7,
+    "memory_gib": 8,
+    "system": "macOS 27.0.1",
+    "model": "MacBook Air"
+  },
+  "files": {
+    "ct2-t5-precision-review/python/ctranslate2/converters/transformers.py": {
+      "bytes": 194614,
+      "sha256": "1b3d00e9708e2f4da938ca1109aa6640d90c984e74af7fda8f878a01d67c3cda"
+    },
+    "ct2-t5-precision-review/python/ctranslate2/specs/model_spec.py": {
+      "bytes": 25787,
+      "sha256": "35bba19351ad6c473c697c7b1b15a4c908ad64ef593673a082358236f0c2a880"
+    },
+    "mps-llm-artifacts/2176-precision-refresh/model-float32/model.bin": {
+      "bytes": 1497332536,
+      "sha256": "362e1f161a9a373bc2aae34ab3816263f7cbc698b15b7229f0640c8040fedfa4"
+    },
+    "mps-llm-artifacts/2176-precision-refresh/model-float16/model.bin": {
+      "bytes": 748911416,
+      "sha256": "91bfe9e9d3d7d418488b15becb82a5d0bfc7ba817f68c001f54122636bce782c"
+    },
+    "mps-llm-artifacts/install-2176-integration/lib/libctranslate2.4.9.1.dylib": {
+      "bytes": 4016776,
+      "sha256": "19262a04480d35373d65590ad8a67002fd43ae70ee9eaea0b6e86b1610920074"
+    },
+    "mps-llm-artifacts/install-t5-cpu-throughput-mps/lib/libctranslate2.4.9.1.dylib": {
+      "bytes": 4016520,
+      "sha256": "94c2401905efd9e15892cf28070f283312929f655db9e8284e21c5ab6e66722c"
+    },
+    "ct2-t5-precision-integration/python/ctranslate2/converters/transformers.py": {
+      "bytes": 194614,
+      "sha256": "1b3d00e9708e2f4da938ca1109aa6640d90c984e74af7fda8f878a01d67c3cda"
+    },
+    "mps-llm-artifacts/install-2176-standalone/lib/libctranslate2.4.9.1.dylib": {
+      "bytes": 3984984,
+      "sha256": "12dc6a9d1223420a1de9f31cb68bfcd3da7c372b15ae8f52b758832f1805c8ee"
+    },
+    "ct2-t5-precision-integration/python/ctranslate2/_ext.cpython-311-darwin.so": {
+      "bytes": 1815480,
+      "sha256": "d65cc3fcad8d5cd8041fcdda109aa1e16952a5a8282d63b39af5ee19cc79a016"
+    },
+    "mps-llm-artifacts/2176-precision-refresh/qualify.py": {
+      "bytes": 9213,
+      "sha256": "46336ab847be94163adc0fa12b606088c881d9ba1da2f5c6f1a739274aa3ac15"
+    },
+    "mps-llm-artifacts/2176-precision-refresh/memory.mm": {
+      "bytes": 723,
+      "sha256": "d7efea1ddb0be5f4b4d2a66e58bbf530641b1eddea47e3287431e0fa448c67e6"
+    },
+    "mps-llm-artifacts/2176-precision-refresh/inputs.json": {
+      "bytes": 58511,
+      "sha256": "fa2756d2c1eb28cc608b85f2f3d415dc1e3ac6e139bcbfa80b0e9d4a03d76b54"
+    }
+  },
+  "qualification_scope": "Precision branch plus #2175 masking only; paused encoder-scale correction excluded."
+}
