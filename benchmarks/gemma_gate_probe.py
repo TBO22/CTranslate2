@@ -50,6 +50,8 @@ def main():
 
     import ctranslate2
     inputs = json.loads(a.inputs.read_text())["tokens"]
+    if a.fixed and a.fixed < max(len(x)-1 for x in inputs):
+        raise ValueError("Fixed length must retain every constrained prompt token")
     generator = ctranslate2.Generator(str(a.model), device="cpu",
                                     compute_type=a.compute_type,
                                     intra_threads=2, inter_threads=1)
@@ -65,10 +67,12 @@ def main():
     sequences = [x.sequences[0] for x in results]
     generated = []
     for prompt, sequence in zip(inputs, sequences):
-        assert sequence[:len(prompt)] == prompt
-        generated.append(len(sequence)-len(prompt))
+        # The first token initializes the decoder and is not returned.
+        prefix = prompt[1:]
+        assert sequence[:len(prefix)] == prefix
+        generated.append(len(sequence)-len(prefix))
     if a.fixed:
-        assert generated == [a.fixed]*len(inputs), generated
+        assert [len(x) for x in sequences] == [a.fixed]*len(inputs)
     native = None
     if sys.platform == "darwin":
         import ctypes

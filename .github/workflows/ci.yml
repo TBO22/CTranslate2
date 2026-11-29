@@ -11,9 +11,9 @@ on:
         type: string
         default: '4'
       fixed:
-        description: Generated tokens per example in fixed-work mode
+        description: Returned tokens per example in fixed-work mode, including constrained prompt
         type: string
-        default: '128'
+        default: '512'
 permissions:
   contents: read
   actions: read
