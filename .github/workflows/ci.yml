@@ -2,6 +2,10 @@ name: Diagnose Gemma macOS gate and Windows benchmark
 on:
   workflow_dispatch:
     inputs:
+      apt_only:
+        description: Run only the Ubuntu APT failure/recovery probe
+        type: boolean
+        default: false
       samples:
         description: Number of pinned SQuAD prompts
         type: string
@@ -19,6 +23,7 @@ permissions:
   actions: read
 jobs:
   windows-benchmark:
+    if: ${{ !inputs.apt_only }}
     runs-on: windows-2022
     steps:
       - uses: actions/checkout@v5
@@ -30,6 +35,7 @@ jobs:
       - run: python -m pip install pytest
       - run: python -m pytest -v python/tests/test_llm_perplexity.py tools/benchmark/llm/test_metrics.py
   gemma-pairs:
+    if: ${{ !inputs.apt_only }}
     runs-on: macos-15
     timeout-minutes: 110
     env:
@@ -73,3 +79,17 @@ jobs:
             inputs.json
             model-hashes.txt
             hardware.txt
+  apt-probe:
+    if: ${{ inputs.apt_only }}
+    runs-on: ubuntu-24.04
+    container: ubuntu:22.04
+    steps:
+      - uses: actions/checkout@v5
+      - name: Reproduce partial update success and strict failure
+        shell: bash
+        run: bash benchmarks/probe_apt_update.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apt-update-probe
+          path: apt-probe
