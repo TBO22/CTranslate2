@@ -1,0 +1,75 @@
+name: Diagnose Gemma macOS gate and Windows benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: Number of pinned SQuAD prompts
+        type: string
+        default: '8'
+      repeats:
+        description: Number of alternating paired repeats
+        type: string
+        default: '4'
+      fixed:
+        description: Generated tokens per example in fixed-work mode
+        type: string
+        default: '128'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  windows-benchmark:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: 8fcaca18def66d3582a6206a6ddde0387fa0fc14
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pytest
+      - run: python -m pytest -v python/tests/test_llm_perplexity.py tools/benchmark/llm/test_metrics.py
+  gemma-pairs:
+    runs-on: macos-15
+    timeout-minutes: 110
+    env:
+      HF_HOME: ${{ runner.temp }}/huggingface
+      VECLIB_MAXIMUM_THREADS: '2'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install shared conversion dependencies
+        run: python -m pip install 'torch==2.12' 'transformers==5.24.0' sentencepiece datasets pyyaml
+      - name: Install exact candidate and published baseline wheels
+        run: |
+          gh run download 46172175449 --repo TBO22/CTranslate2 --name python-wheels-macOS-arm64 --dir wheels
+          python -m venv --system-site-packages baseline
+          python -m venv --system-site-packages candidate
+          baseline/bin/python -m pip install --no-deps 'ctranslate2==4.9.1'
+          candidate/bin/python -m pip install --no-deps wheels/*cp312*arm64.whl
+      - name: Prepare pinned model and prompts
+        run: |
+          mkdir -p models results
+          python benchmarks/gemma_gate_probe.py inputs --output inputs.json --limit '${{ inputs.samples }}'
+          baseline/bin/python benchmarks/gemma_gate_probe.py convert --output models/baseline
+          candidate/bin/python benchmarks/gemma_gate_probe.py convert --output models/candidate
+          shasum -a 256 models/*/model.bin | tee model-hashes.txt
+          system_profiler SPHardwareDataType SPDisplaysDataType > hardware.txt
+      - name: Run alternating same-host natural and fixed-work requests
+        run: >-
+          python benchmarks/run_gemma_gate_pairs.py
+          --baseline-python baseline/bin/python --candidate-python candidate/bin/python
+          --inputs inputs.json --models models --output results
+          --repeats '${{ inputs.repeats }}' --fixed '${{ inputs.fixed }}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gemma-macos-gate-diagnosis
+          path: |
+            results
+            inputs.json
+            model-hashes.txt
+            hardware.txt
