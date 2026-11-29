@@ -33,7 +33,7 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 110
     env:
-      HF_HOME: ${{ runner.temp }}/huggingface
+      HF_HOME: ${{ github.workspace }}/.hf-cache
       VECLIB_MAXIMUM_THREADS: '2'
       GH_TOKEN: ${{ github.token }}
     steps:
