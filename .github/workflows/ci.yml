@@ -6,6 +6,15 @@ on:
         description: Run only the Ubuntu APT failure/recovery probe
         type: boolean
         default: false
+      same_wheel:
+        description: Install the exact same candidate wheel under both labels as a noise control
+        type: boolean
+        default: false
+      mode:
+        description: Generation modes to compare
+        type: choice
+        options: [both, natural, fixed]
+        default: both
       samples:
         description: Number of pinned SQuAD prompts
         type: string
@@ -23,7 +32,7 @@ permissions:
   actions: read
 jobs:
   windows-benchmark:
-    if: ${{ !inputs.apt_only }}
+    if: ${{ !inputs.apt_only && !inputs.same_wheel }}
     runs-on: windows-2022
     steps:
       - uses: actions/checkout@v5
@@ -50,11 +59,17 @@ jobs:
       - name: Install shared conversion dependencies
         run: python -m pip install 'torch==2.12' 'transformers==5.24.0' sentencepiece datasets pyyaml
       - name: Install exact candidate and published baseline wheels
+        env:
+          SAME_WHEEL: ${{ inputs.same_wheel }}
         run: |
           gh run download 46172175449 --repo TBO22/CTranslate2 --name python-wheels-macOS-arm64 --dir wheels
           python -m venv --system-site-packages baseline
           python -m venv --system-site-packages candidate
-          baseline/bin/python -m pip install --no-deps 'ctranslate2==4.9.1'
+          if [ "$SAME_WHEEL" = true ]; then
+            baseline/bin/python -m pip install --no-deps wheels/*cp312*arm64.whl
+          else
+            baseline/bin/python -m pip install --no-deps 'ctranslate2==4.9.1'
+          fi
           candidate/bin/python -m pip install --no-deps wheels/*cp312*arm64.whl
       - name: Prepare pinned model and prompts
         run: |
@@ -69,6 +84,7 @@ jobs:
           python benchmarks/run_gemma_gate_pairs.py
           --baseline-python baseline/bin/python --candidate-python candidate/bin/python
           --inputs inputs.json --models models --output results
+          --mode '${{ inputs.mode }}'
           --repeats '${{ inputs.repeats }}' --fixed '${{ inputs.fixed }}'
       - uses: actions/upload-artifact@v4
         if: always()

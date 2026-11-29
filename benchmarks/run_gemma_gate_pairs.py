@@ -16,11 +16,12 @@ p.add_argument('--models', required=True, type=Path)
 p.add_argument('--output', required=True, type=Path)
 p.add_argument('--repeats', type=int, default=4)
 p.add_argument('--fixed', type=int, default=512)
+p.add_argument('--mode', choices=('both','natural','fixed'), default='both')
 a=p.parse_args()
 a.output.mkdir(parents=True,exist_ok=True)
 probe=Path(__file__).with_name('gemma_gate_probe.py')
 records={}
-for fixed in (0,a.fixed):
+for fixed in ((0,a.fixed) if a.mode=='both' else (0,) if a.mode=='natural' else (a.fixed,)):
     mode='fixed' if fixed else 'natural'
     records[mode]={label:[] for label in ('baseline','candidate')}
     for repeat in range(a.repeats):
