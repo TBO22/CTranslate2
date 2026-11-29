@@ -2600,5 +2600,24 @@
     "The identical-wheel control demonstrates substantial measurement variation without native-code, model, input or output changes.",
     "The physical-M1 comparison tests the same full prompt set with the same native library hashes. Relative comparisons are within each host; absolute performance and greedy outputs are not compared across macOS versions.",
     "These measurements do not prove that every possible performance regression is absent. Release-gate thresholds and Gemma execution code remain unchanged."
-  ]
+  ],
+  "fresh_ci": {
+    "pr": 2175,
+    "head": "26bf2e6016c06808eccdce1fb468a882ad320b93",
+    "checks_passed": 31,
+    "checks_failed": 0,
+    "run_url": "https://github.com/OpenNMT/CTranslate2/actions/runs/46242618752",
+    "macos_gate_url": "https://github.com/OpenNMT/CTranslate2/actions/runs/46242618752/job/141295074158",
+    "gemma_macos_tokens_per_s": {
+      "float32": {
+        "baseline": 31.6857,
+        "candidate": 37.0684
+      },
+      "int8_float32": {
+        "baseline": 59.5375,
+        "candidate": 60.8549
+      }
+    },
+    "note": "All four release gates and both Docker builds passed. These returned-token rates are CI measurements, not a claim of kernel optimization; gate thresholds were unchanged."
+  }
 }
