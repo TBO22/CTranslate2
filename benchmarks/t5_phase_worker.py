@@ -39,7 +39,9 @@ def main():
         if args.operators:
             timers.diag_read_operators.argtypes = [ctypes.POINTER(ctypes.c_uint64)]
             timers.diag_read_operators.restype = None
-    inputs = json.loads(Path(args.inputs).read_text())["tokens"]
+    inputs = json.loads(Path(args.inputs).read_text())
+    if not isinstance(inputs, list) or not all(isinstance(row, list) for row in inputs):
+        raise ValueError("Expected a list of token sequences")
     translator = ctranslate2.Translator(
         args.model, device="cpu", compute_type=args.compute_type,
         intra_threads=2, inter_threads=1,
