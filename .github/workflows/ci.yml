@@ -2,6 +2,10 @@ name: PR 2176 CPU release gate investigation
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        type: choice
+        options: [compare, profile]
+        default: compare
       limit:
         type: string
         default: '50'
@@ -52,8 +56,27 @@ jobs:
           cmp results/base/model/model.bin results/candidate/model/model.bin
           cmp results/base/inputs.json results/candidate/inputs.json
       - name: Measure natural and fixed work with an identical-wheel control
+        if: inputs.mode != 'profile'
         run: |
           python benchmarks/t5_gate_probe.py compare --out results --baseline "$PWD/baseline/bin/python" --candidate "$PWD/candidate/bin/python" --repeats '${{ inputs.repeats }}'
+      - uses: actions/checkout@v5
+        if: inputs.mode == 'profile'
+        with:
+          repository: OpenNMT/CTranslate2
+          ref: v4.9.2
+          path: reference-headers
+      - uses: actions/checkout@v5
+        if: inputs.mode == 'profile'
+        with:
+          repository: OpenNMT/CTranslate2
+          ref: ca80ac547f278eb30b8178199deceacf52b65ee7
+          path: candidate-headers
+      - name: Verify ABI and measure phases plus allocator control
+        if: inputs.mode == 'profile'
+        run: |
+          cmp reference-headers/include/ctranslate2/storage_view.h candidate-headers/include/ctranslate2/storage_view.h
+          cmp reference-headers/include/ctranslate2/types.h candidate-headers/include/ctranslate2/types.h
+          python benchmarks/t5_phase_profile.py --out results --baseline "$PWD/baseline/bin/python" --candidate "$PWD/candidate/bin/python" --headers "$PWD/reference-headers"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
