@@ -1,0 +1,155 @@
+[2026-12-15 17:33:21.815] [ctranslate2] [thread 4387057] [warning] The Apple Metal (MPS) backend is experimental.
+CT2 MPS profile: command_buffers_created=95506 command_buffers_committed=95506 compute_dispatches=216782 blit_operations=0 synchronizations=722 gemms=62956 gemvs=23136 cpu_fallbacks=0 topk_gpu_calls=696 topk_cpu_calls=0 buffer_lookups=769451 buffer_lookup_comparisons=769451 allocations=140113 allocated_bytes=56095063408 copied_bytes=805751968 gpu_time_ms=45421.140
+CT2 MPS kernel: name=mps_matrix_gemm dispatches=34833
+CT2 MPS kernel: name=bias_add_f16 dispatches=34372
+CT2 MPS kernel: name=layer_norm_f16 dispatches=26234
+CT2 MPS kernel: name=softmax_f16 dispatches=17712
+CT2 MPS kernel: name=small_m5_gemm_nt_f16 dispatches=16936
+CT2 MPS kernel: name=concat2_f16 dispatches=16416
+CT2 MPS kernel: name=gather_block_vec4_f16 dispatches=12036
+CT2 MPS kernel: name=gemv_row_output_major_f16 dispatches=11712
+CT2 MPS kernel: name=transpose_0213_vec4_f16 dispatches=11472
+CT2 MPS kernel: name=gemv_row_f16 dispatches=11424
+CT2 MPS kernel: name=tiled_gemm_f16 dispatches=11187
+CT2 MPS kernel: name=split3_f16 dispatches=8520
+CT2 MPS kernel: name=broadcast_f16 dispatches=1174
+CT2 MPS kernel: name=indexed_fill_f16 dispatches=696
+CT2 MPS kernel: name=small_topk_16_f16 dispatches=464
+CT2 MPS kernel: name=tile_i32 dispatches=448
+CT2 MPS kernel: name=timestamp_rules_f16 dispatches=372
+CT2 MPS kernel: name=split2_f16 dispatches=288
+CT2 MPS kernel: name=argmax_f16 dispatches=232
+CT2 MPS kernel: name=tile_f16 dispatches=216
+CT2 MPS kernel: name=prepare_length_mask dispatches=12
+CT2 MPS kernel: name=fill_i32 dispatches=12
+CT2 MPS kernel: name=gather_i32 dispatches=8
+CT2 MPS kernel: name=im2col_conv1d_f16 dispatches=4
+CT2 MPS kernel: name=transpose_3d_f16 dispatches=2
+CT2 MPS detail: gemm_epilogue m=5 n=768 bias=1 residual=1 activation=-1 calls=8352
+CT2 MPS detail: gemm_epilogue m=8 n=768 bias=1 residual=1 activation=-1 calls=7200
+CT2 MPS detail: gemm_epilogue m=40 n=768 bias=1 residual=1 activation=-1 calls=6912
+CT2 MPS detail: transpose4 dtype=float16 dims=1x5x12x64 perm=0213 calls=2784
+CT2 MPS detail: gemm_epilogue m=5 n=3072 bias=1 residual=0 activation=6 calls=2784
+CT2 MPS detail: gemm_epilogue m=5 n=2304 bias=1 residual=0 activation=-1 calls=2784
+CT2 MPS detail: gemm_epilogue m=5 n=768 bias=1 residual=0 activation=-1 calls=2784
+CT2 MPS detail: transpose4 dtype=float16 dims=1x12x5x64 perm=0213 calls=2784
+CT2 MPS detail: gemm_epilogue m=8 n=3072 bias=1 residual=0 activation=6 calls=2400
+CT2 MPS detail: gemm_epilogue m=8 n=768 bias=1 residual=0 activation=-1 calls=2400
+CT2 MPS detail: gemm_epilogue m=8 n=2304 bias=1 residual=0 activation=-1 calls=2400
+CT2 MPS detail: gemm_epilogue m=40 n=3072 bias=1 residual=0 activation=6 calls=2304
+CT2 MPS detail: transpose4 dtype=float16 dims=8x5x12x64 perm=0213 calls=2304
+CT2 MPS detail: gemm_epilogue m=40 n=768 bias=1 residual=0 activation=-1 calls=2304
+CT2 MPS detail: gemm_epilogue m=40 n=2304 bias=1 residual=0 activation=-1 calls=2304
+CT2 MPS detail: transpose4 dtype=float16 dims=8x12x5x64 perm=0213 calls=2304
+CT2 MPS detail: gemm_epilogue m=20 n=768 bias=1 residual=1 activation=-1 calls=1440
+CT2 MPS detail: gemm_epilogue m=4 n=768 bias=1 residual=1 activation=-1 calls=1440
+CT2 MPS detail: gemm_epilogue m=20 n=768 bias=1 residual=0 activation=-1 calls=480
+CT2 MPS detail: gemm_epilogue m=20 n=2304 bias=1 residual=0 activation=-1 calls=480
+CT2 MPS detail: transpose4 dtype=float16 dims=4x12x5x64 perm=0213 calls=480
+CT2 MPS detail: transpose4 dtype=float16 dims=4x5x12x64 perm=0213 calls=480
+CT2 MPS detail: gemm_epilogue m=4 n=2304 bias=1 residual=0 activation=-1 calls=480
+CT2 MPS detail: gemm_epilogue m=4 n=768 bias=1 residual=0 activation=-1 calls=480
+CT2 MPS detail: gemm_epilogue m=4 n=3072 bias=1 residual=0 activation=6 calls=480
+CT2 MPS detail: gemm_epilogue m=20 n=3072 bias=1 residual=0 activation=6 calls=480
+CT2 MPS detail: gather dtype=float16 copy=1152000 batch_stride=9216000 indices=4 per_batch=4 calls=384
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=39831552 indices=5 per_batch=5 calls=232
+CT2 MPS detail: gemm_epilogue m=5 n=51864 bias=0 residual=0 activation=-1 calls=232
+CT2 MPS detail: tile dtype=int32 outer=1 inner=5 repeats=1 calls=224
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=39831552 indices=8 per_batch=8 calls=200
+CT2 MPS detail: gemm_epilogue m=8 n=51864 bias=0 residual=0 activation=-1 calls=192
+CT2 MPS detail: gather dtype=float16 copy=1536 batch_stride=61440 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=7680 batch_stride=307200 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=2304 batch_stride=92160 indices=40 per_batch=40 calls=192
+CT2 MPS detail: tile dtype=int32 outer=1 inner=40 repeats=1 calls=192
+CT2 MPS detail: gather dtype=float16 copy=9984 batch_stride=399360 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=10752 batch_stride=53760 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=9216 batch_stride=46080 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=10752 batch_stride=430080 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=13824 batch_stride=552960 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=15360 batch_stride=614400 indices=40 per_batch=40 calls=192
+CT2 MPS detail: transpose4 dtype=float16 dims=8x1500x24x64 perm=0213 calls=192
+CT2 MPS detail: gemm_epilogue m=12000 n=1536 bias=1 residual=0 activation=-1 calls=192
+CT2 MPS detail: gather dtype=float16 copy=16128 batch_stride=645120 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=16896 batch_stride=675840 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=18432 batch_stride=92160 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=16896 batch_stride=84480 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=6912 batch_stride=276480 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=39831552 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=3840 batch_stride=19200 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=8448 batch_stride=42240 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=2304 batch_stride=11520 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=12288 batch_stride=61440 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=4608 batch_stride=23040 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=17664 batch_stride=88320 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=3072 batch_stride=15360 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=19968 batch_stride=99840 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gemm_epilogue m=40 n=51864 bias=0 residual=0 activation=-1 calls=192
+CT2 MPS detail: gather dtype=float16 copy=6144 batch_stride=245760 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=7680 batch_stride=38400 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=3072 batch_stride=122880 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=9984 batch_stride=49920 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=6144 batch_stride=30720 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=1536 batch_stride=7680 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=17664 batch_stride=706560 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=20736 batch_stride=103680 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=6912 batch_stride=34560 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=4608 batch_stride=184320 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=13056 batch_stride=522240 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=20736 batch_stride=414720 indices=20 per_batch=20 calls=192
+CT2 MPS detail: gather dtype=float16 copy=19200 batch_stride=96000 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=8448 batch_stride=337920 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=13824 batch_stride=69120 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=12288 batch_stride=491520 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=11520 batch_stride=57600 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=16128 batch_stride=80640 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=11520 batch_stride=460800 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=19968 batch_stride=399360 indices=20 per_batch=20 calls=192
+CT2 MPS detail: gather dtype=float16 copy=5376 batch_stride=215040 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=15360 batch_stride=76800 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=14592 batch_stride=583680 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=14592 batch_stride=72960 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=3840 batch_stride=153600 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=13056 batch_stride=65280 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gather dtype=float16 copy=9216 batch_stride=368640 indices=40 per_batch=40 calls=192
+CT2 MPS detail: gather dtype=float16 copy=5376 batch_stride=26880 indices=5 per_batch=5 calls=192
+CT2 MPS detail: gemm_epilogue m=1 n=768 bias=1 residual=1 activation=-1 calls=144
+CT2 MPS detail: gather dtype=float16 copy=18432 batch_stride=147456 indices=4 per_batch=4 calls=96
+CT2 MPS detail: gather dtype=float16 copy=23040 batch_stride=460800 indices=20 per_batch=20 calls=96
+CT2 MPS detail: gather dtype=float16 copy=18432 batch_stride=737280 indices=40 per_batch=40 calls=96
+CT2 MPS detail: gather dtype=float16 copy=19200 batch_stride=384000 indices=20 per_batch=20 calls=96
+CT2 MPS detail: gather dtype=float16 copy=18432 batch_stride=737280 indices=20 per_batch=20 calls=96
+CT2 MPS detail: tile dtype=float16 outer=8 inner=768 repeats=5 calls=96
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=30720 indices=40 per_batch=40 calls=96
+CT2 MPS detail: gemm_epilogue m=1500 n=1536 bias=1 residual=0 activation=-1 calls=96
+CT2 MPS detail: transpose4 dtype=float16 dims=1x1500x24x64 perm=0213 calls=96
+CT2 MPS detail: tile dtype=float16 outer=1 inner=768 repeats=5 calls=96
+CT2 MPS detail: gather dtype=float16 copy=23040 batch_stride=115200 indices=5 per_batch=5 calls=96
+CT2 MPS detail: gather dtype=float16 copy=19200 batch_stride=768000 indices=20 per_batch=20 calls=96
+CT2 MPS detail: gather dtype=float16 copy=21504 batch_stride=107520 indices=5 per_batch=5 calls=96
+CT2 MPS detail: gather dtype=float16 copy=22272 batch_stride=111360 indices=5 per_batch=5 calls=96
+CT2 MPS detail: gather dtype=float16 copy=19200 batch_stride=153600 indices=4 per_batch=4 calls=96
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=3840 indices=5 per_batch=5 calls=96
+CT2 MPS detail: gather dtype=float16 copy=22272 batch_stride=445440 indices=20 per_batch=20 calls=96
+CT2 MPS detail: gather dtype=float16 copy=21504 batch_stride=430080 indices=20 per_batch=20 calls=96
+CT2 MPS detail: gemm_epilogue m=1 n=768 bias=1 residual=0 activation=-1 calls=48
+CT2 MPS detail: gemm_epilogue m=1 n=2304 bias=1 residual=0 activation=-1 calls=48
+CT2 MPS detail: gemm_epilogue m=1 n=3072 bias=1 residual=0 activation=6 calls=48
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=39831552 indices=4 per_batch=4 calls=40
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=39831552 indices=20 per_batch=20 calls=40
+CT2 MPS detail: gemm_epilogue m=20 n=51864 bias=0 residual=0 activation=-1 calls=40
+CT2 MPS detail: gemm_epilogue m=4 n=51864 bias=0 residual=0 activation=-1 calls=40
+CT2 MPS detail: tile dtype=int32 outer=1 inner=20 repeats=1 calls=32
+CT2 MPS detail: gemm_epilogue m=12000 n=768 bias=1 residual=1 activation=-1 calls=24
+CT2 MPS detail: gemm_epilogue m=1500 n=768 bias=1 residual=1 activation=-1 calls=24
+CT2 MPS detail: tile dtype=float16 outer=1 inner=9216000 repeats=1 calls=16
+CT2 MPS detail: transpose4 dtype=float16 dims=8x12x1500x64 perm=0213 calls=12
+CT2 MPS detail: gemm_epilogue m=12000 n=2304 bias=1 residual=0 activation=-1 calls=12
+CT2 MPS detail: transpose4 dtype=float16 dims=8x1500x36x64 perm=0213 calls=12
+CT2 MPS detail: transpose4 dtype=float16 dims=1x12x1500x64 perm=0213 calls=12
+CT2 MPS detail: gemm_epilogue m=12000 n=3072 bias=1 residual=0 activation=6 calls=12
+CT2 MPS detail: gemm_epilogue m=1500 n=2304 bias=1 residual=0 activation=-1 calls=12
+CT2 MPS detail: transpose4 dtype=float16 dims=1x1500x36x64 perm=0213 calls=12
+CT2 MPS detail: gemm_epilogue m=1500 n=3072 bias=1 residual=0 activation=6 calls=12
+CT2 MPS detail: gather dtype=int32 copy=5 batch_stride=40 indices=4 per_batch=4 calls=8
+CT2 MPS detail: tile dtype=float16 outer=1 inner=1152000 repeats=1 calls=8
+CT2 MPS detail: gather dtype=float16 copy=768 batch_stride=39831552 indices=1 per_batch=1 calls=4

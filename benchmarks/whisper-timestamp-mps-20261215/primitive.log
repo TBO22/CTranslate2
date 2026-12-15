@@ -1,0 +1,4 @@
+fp16_timestamp_rules_1   avg_ms=0.261440 samples=100
+fp16_timestamp_rules_5   avg_ms=0.210360 samples=100
+fp16_timestamp_rules_8   avg_ms=0.232210 samples=100
+fp16_timestamp_rules_40  avg_ms=0.683740 samples=100

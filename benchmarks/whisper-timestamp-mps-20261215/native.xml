@@ -1,0 +1,935 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="684" failures="0" disabled="0" errors="0" time="10.643" timestamp="2026-12-15T17:25:45.695" name="AllTests">
+  <testsuite name="AllocatorTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.696">
+    <testcase name="FollowsMklBackend" file="tests/allocator_test.cc" line="10" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.696" classname="AllocatorTest" />
+    <testcase name="ReturnsAlignedMemory" file="tests/allocator_test.cc" line="14" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.696" classname="AllocatorTest" />
+  </testsuite>
+  <testsuite name="AttentionTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.003" timestamp="2026-12-15T17:25:45.696">
+    <testcase name="AlignmentScorePrecision" file="tests/attention_test.cc" line="96" status="run" result="completed" time="0.002" timestamp="2026-12-15T17:25:45.696" classname="AttentionTest" />
+    <testcase name="EncoderWindowRecognizesPackedMemoryProjection" file="tests/attention_test.cc" line="413" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:45.698" classname="AttentionTest" />
+  </testsuite>
+  <testsuite name="CrossAttentionTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.001" timestamp="2026-12-15T17:25:45.699">
+    <testcase name="MultiQueryAttention" file="tests/attention_test.cc" line="202" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:45.699" classname="CrossAttentionTest" />
+    <testcase name="GroupedQueryAttention" file="tests/attention_test.cc" line="239" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="CrossAttentionTest" />
+    <testcase name="StandardMultiHeadAttention" file="tests/attention_test.cc" line="455" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="CrossAttentionTest" />
+  </testsuite>
+  <testsuite name="BatchingTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.701">
+    <testcase name="RebatchInput" file="tests/batching_test.cc" line="6" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="BatchingTest" />
+    <testcase name="BatchReaderGetNext_Examples" file="tests/batching_test.cc" line="40" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="BatchingTest" />
+    <testcase name="BatchReaderGetNext_TokensFixed" file="tests/batching_test.cc" line="60" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="BatchingTest" />
+    <testcase name="BatchReaderGetNext_TokensDynamic" file="tests/batching_test.cc" line="89" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="BatchingTest" />
+    <testcase name="BatchReaderGetNext_TokensFixed2" file="tests/batching_test.cc" line="111" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="BatchingTest" />
+    <testcase name="BatchReaderGetNext_TokensDynamic2" file="tests/batching_test.cc" line="135" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="BatchingTest" />
+  </testsuite>
+  <testsuite name="DecodingTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.701">
+    <testcase name="DisableTokens" file="tests/decoding_test.cc" line="5" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="DecodingTest" />
+    <testcase name="DisableTokensRejectsOutOfRangeIds" file="tests/decoding_test.cc" line="18" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="DecodingTest" />
+  </testsuite>
+  <testsuite name="DevicesTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.701">
+    <testcase name="ExplicitCPU" file="tests/devices_test.cc" line="12" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="DevicesTest" />
+    <testcase name="MPSIsExplicitOptIn" file="tests/devices_test.cc" line="31" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="DevicesTest" />
+  </testsuite>
+  <testsuite name="GatedDeltaLayerTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.001" timestamp="2026-12-15T17:25:45.701">
+    <testcase name="IndependentNonzeroStateScalarEquation" file="tests/gated_delta_layer_test.cc" line="113" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.701" classname="GatedDeltaLayerTest" />
+    <testcase name="ChunkStepParityWithGroupedHeadsAndNonzeroCaches" file="tests/gated_delta_layer_test.cc" line="147" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.702" classname="GatedDeltaLayerTest" />
+    <testcase name="EmptyInputPreservesCachesAndKernelOneWorks" file="tests/gated_delta_layer_test.cc" line="171" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.702" classname="GatedDeltaLayerTest" />
+    <testcase name="GuardsShapesTypesAndRetainedAllocationAliases" file="tests/gated_delta_layer_test.cc" line="190" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.702" classname="GatedDeltaLayerTest" />
+    <testcase name="RejectsInvalidConfiguration" file="tests/gated_delta_layer_test.cc" line="215" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.703" classname="GatedDeltaLayerTest" />
+    <testcase name="NumericalFailureDoesNotCommitCaches" file="tests/gated_delta_layer_test.cc" line="224" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.703" classname="GatedDeltaLayerTest" />
+  </testsuite>
+  <testsuite name="SparseMoETest" tests="9" failures="0" disabled="0" skipped="2" errors="0" time="0.002" timestamp="2026-12-15T17:25:45.703">
+    <testcase name="GpuExpertMatchesProjectionByProjectionReference" file="tests/moe_layer_test.cc" line="69" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.703" classname="SparseMoETest">
+      <skipped message="tests/moe_layer_test.cc:71&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/moe_layer_test.cc:71
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+    <testcase name="BoundedGpuCacheEvictsAndReloadsWithoutChangingResults" file="tests/moe_layer_test.cc" line="179" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.703" classname="SparseMoETest">
+      <skipped message="tests/moe_layer_test.cc:181&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/moe_layer_test.cc:181
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+    <testcase name="IndependentScalarEquation" file="tests/moe_layer_test.cc" line="232" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.703" classname="SparseMoETest" />
+    <testcase name="UnselectedExpertDoesNotAffectOutput" file="tests/moe_layer_test.cc" line="250" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.704" classname="SparseMoETest" />
+    <testcase name="SharedGateIsInputDependent" file="tests/moe_layer_test.cc" line="259" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.704" classname="SparseMoETest" />
+    <testcase name="EmptyRows" file="tests/moe_layer_test.cc" line="269" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.704" classname="SparseMoETest" />
+    <testcase name="ConstructorGuards" file="tests/moe_layer_test.cc" line="277" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.704" classname="SparseMoETest" />
+    <testcase name="InputAndAliasingGuards" file="tests/moe_layer_test.cc" line="286" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.704" classname="SparseMoETest" />
+    <testcase name="ExplicitInt8WeightsIndependentQuantizedReference" file="tests/moe_layer_test.cc" line="303" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.704" classname="SparseMoETest" />
+  </testsuite>
+  <testsuite name="Drama3SerializationTest" tests="1" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.705">
+    <testcase name="PythonModelSpecNativeReader" file="tests/drama3_serialization_test.cc" line="22" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.705" classname="Drama3SerializationTest">
+      <skipped message="tests/drama3_serialization_test.cc:25&#x0A;Set CT2_DRAMA3_SERIALIZATION_FIXTURE to a standard serialization fixture&#x0A;"><![CDATA[tests/drama3_serialization_test.cc:25
+Set CT2_DRAMA3_SERIALIZATION_FIXTURE to a standard serialization fixture
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="DramaDeviceWeightsTest" tests="4" failures="0" disabled="0" skipped="3" errors="0" time="0." timestamp="2026-12-15T17:25:45.705">
+    <testcase name="ConcurrentPreparationAndLastOwnerEviction" file="tests/drama_device_weights_test.cc" line="25" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.705" classname="DramaDeviceWeightsTest" />
+    <testcase name="GpuReplicaMemoryAndConcurrentExecution" file="tests/drama_device_weights_test.cc" line="51" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.705" classname="DramaDeviceWeightsTest">
+      <skipped message="tests/drama_device_weights_test.cc:53&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/drama_device_weights_test.cc:53
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+    <testcase name="SelectedGpuWeightsShareOnlyMatchingSelections" file="tests/drama_device_weights_test.cc" line="119" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.705" classname="DramaDeviceWeightsTest">
+      <skipped message="tests/drama_device_weights_test.cc:121&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/drama_device_weights_test.cc:121
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+    <testcase name="ImmutableParametersShareUploadsAcrossReplicas" file="tests/drama_device_weights_test.cc" line="145" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.705" classname="DramaDeviceWeightsTest">
+      <skipped message="tests/drama_device_weights_test.cc:147&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/drama_device_weights_test.cc:147
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="Drama3ModelTest" tests="17" failures="0" disabled="0" skipped="1" errors="0" time="0.009" timestamp="2026-12-15T17:25:45.705">
+    <testcase name="MemoryBudgetParsesDecimalGbAndRejectsInvalidValues" file="tests/drama3_model_test.cc" line="102" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.705" classname="Drama3ModelTest" />
+    <testcase name="GpuExpertCacheValidatesBudgetAndDeviceBeforeLoading" file="tests/drama3_model_test.cc" line="113" status="run" result="completed" time="0.002" timestamp="2026-12-15T17:25:45.706" classname="Drama3ModelTest" />
+    <testcase name="GpuCachePreservesStandardInt8Storage" file="tests/drama3_model_test.cc" line="186" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:45.708" classname="Drama3ModelTest" />
+    <testcase name="GpuCacheLoadsFloatingPointCheckpointsWithoutQuantizing" file="tests/drama3_model_test.cc" line="196" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:45.710" classname="Drama3ModelTest" />
+    <testcase name="MappedExpertsPreserveBytesScalesAndModelCopyLifetime" file="tests/drama3_model_test.cc" line="216" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.711" classname="Drama3ModelTest" />
+    <testcase name="CpuExpertsUseAllocatedStorage" file="tests/drama3_model_test.cc" line="235" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.711" classname="Drama3ModelTest" />
+    <testcase name="MappedExpertsAllowRuntimeConversionAndRejectTruncatedPayloads" file="tests/drama3_model_test.cc" line="246" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.712" classname="Drama3ModelTest" />
+    <testcase name="MemoryReadersFallBackToAllocatedWeights" file="tests/drama3_model_test.cc" line="258" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.713" classname="Drama3ModelTest" />
+    <testcase name="SourceFp8CpuExpertsUseAllocatedStorage" file="tests/drama3_model_test.cc" line="264" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.713" classname="Drama3ModelTest" />
+    <testcase name="GpuCacheMapsSourceFp8Experts" file="tests/drama3_model_test.cc" line="273" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.713" classname="Drama3ModelTest" />
+    <testcase name="MappedFp8CpuProjectionMatchesResidentWeights" file="tests/drama3_model_test.cc" line="282" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.714" classname="Drama3ModelTest" />
+    <testcase name="CpuMappingRejectsEagerConversionBeforeLoading" file="tests/drama3_model_test.cc" line="304" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3ModelTest" />
+    <testcase name="RemovedProcessBudgetFailsExplicitly" file="tests/drama3_model_test.cc" line="316" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3ModelTest" />
+    <testcase name="SupportsFloat32LoadingWithoutQuantizingCodecOrBackbone" file="tests/drama3_model_test.cc" line="325" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3ModelTest" />
+    <testcase name="RejectsInvalidLayoutAndMissingSourceConfiguration" file="tests/drama3_model_test.cc" line="343" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3ModelTest" />
+    <testcase name="SupportsInt16WhenAvailable" file="tests/drama3_model_test.cc" line="362" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3ModelTest">
+      <skipped message="tests/drama3_model_test.cc:364&#x0A;INT16 unavailable before model-specific validation&#x0A;"><![CDATA[tests/drama3_model_test.cc:364
+INT16 unavailable before model-specific validation
+]]></skipped>
+    </testcase>
+    <testcase name="RejectsInvalidDeviceBeforeLoadingCheckpoint" file="tests/drama3_model_test.cc" line="370" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3ModelTest" />
+  </testsuite>
+  <testsuite name="Drama3MixedPrecisionTest" tests="7" failures="0" disabled="0" skipped="1" errors="0" time="0.001" timestamp="2026-12-15T17:25:45.715">
+    <testcase name="RejectsLegacyMissingAndUnknownPolicies" file="tests/drama3_mixed_precision_test.cc" line="87" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3MixedPrecisionTest" />
+    <testcase name="SourceFp8SurvivesLoadingAndUsesFloat32Dense" file="tests/drama3_mixed_precision_test.cc" line="96" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.715" classname="Drama3MixedPrecisionTest" />
+    <testcase name="SourceFp8RejectsAmbiguousPolicy" file="tests/drama3_mixed_precision_test.cc" line="120" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.716" classname="Drama3MixedPrecisionTest" />
+    <testcase name="DefaultComputeTypeDoesNotDependOnVariableOrder" file="tests/drama3_mixed_precision_test.cc" line="132" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.716" classname="Drama3MixedPrecisionTest" />
+    <testcase name="StandardComputeTypesUseBackendResolutionAndDense" file="tests/drama3_mixed_precision_test.cc" line="140" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.716" classname="Drama3MixedPrecisionTest" />
+    <testcase name="GpuProjectionsMatchCpuWithCachedAndSelectedWeights" file="tests/drama3_mixed_precision_test.cc" line="175" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.717" classname="Drama3MixedPrecisionTest">
+      <skipped message="tests/drama3_mixed_precision_test.cc:177&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/drama3_mixed_precision_test.cc:177
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+    <testcase name="ConvertsEachExpertBeforeDecodingTheNext" file="tests/drama3_mixed_precision_test.cc" line="274" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="Drama3MixedPrecisionTest" />
+  </testsuite>
+  <testsuite name="GatedSelfAttentionTest" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.717">
+    <testcase name="IndependentGroupedAttentionAndBothRopeLayouts" file="tests/drama_attention_test.cc" line="97" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+    <testcase name="CachedStepsMatchPrefill" file="tests/drama_attention_test.cc" line="114" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+    <testcase name="PerHeadQueryGatePacking" file="tests/drama_attention_test.cc" line="131" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+    <testcase name="DirectAndZeroCenteredGammaAgree" file="tests/drama_attention_test.cc" line="144" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+    <testcase name="CapacityAndShapeGuardsDoNotUpdateCache" file="tests/drama_attention_test.cc" line="158" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+    <testcase name="EmptyAndAliasingAndNonfiniteGuards" file="tests/drama_attention_test.cc" line="175" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+    <testcase name="MultiTokenContinuationMatchesFullCausalAttention" file="tests/drama_attention_test.cc" line="192" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+    <testcase name="ProjectionOverflowDoesNotCommitCacheOrOutput" file="tests/drama_attention_test.cc" line="217" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="GatedSelfAttentionTest" />
+  </testsuite>
+  <testsuite name="DramaAttentionTest" tests="1" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.717">
+    <testcase name="ResidentGpuRotaryCacheCanSwitchDevices" file="tests/drama_attention_test.cc" line="238" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.717" classname="DramaAttentionTest">
+      <skipped message="tests/drama_attention_test.cc:240&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/drama_attention_test.cc:240
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="DramaBlockTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.717">
+    <testcase name="IndependentCompositionHasTwoPrenormResiduals" file="tests/drama_block_test.cc" line="60" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="DramaBlockTest" />
+    <testcase name="SingleStepsAndResetMatchPrefillForBothMixers" file="tests/drama_block_test.cc" line="94" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="DramaBlockTest" />
+    <testcase name="InputAndStateGuards" file="tests/drama_block_test.cc" line="124" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.717" classname="DramaBlockTest" />
+  </testsuite>
+  <testsuite name="DramaBackboneTest" tests="8" failures="0" disabled="0" skipped="1" errors="0" time="0.001" timestamp="2026-12-15T17:25:45.718">
+    <testcase name="HybridCompositionAndIndependentFinalLogits" file="tests/drama_backbone_test.cc" line="65" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.718" classname="DramaBackboneTest" />
+    <testcase name="HybridChunkParityAndReset" file="tests/drama_backbone_test.cc" line="99" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.718" classname="DramaBackboneTest" />
+    <testcase name="ContextLimitAlsoAppliesToGdnOnlyBackbones" file="tests/drama_backbone_test.cc" line="130" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.718" classname="DramaBackboneTest" />
+    <testcase name="InputStateAndAliasGuards" file="tests/drama_backbone_test.cc" line="144" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.718" classname="DramaBackboneTest" />
+    <testcase name="CandidateHeadMatchesFullProjectionAtRequestedIds" file="tests/drama_backbone_test.cc" line="158" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.718" classname="DramaBackboneTest" />
+    <testcase name="CandidateHeadGathersInt8ScalesAndCompensation" file="tests/drama_backbone_test.cc" line="181" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.718" classname="DramaBackboneTest" />
+    <testcase name="CandidateHeadValidatesUniqueInRangeIds" file="tests/drama_backbone_test.cc" line="203" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.719" classname="DramaBackboneTest" />
+    <testcase name="ResidentGpuMatchesHybridProjectionReference" file="tests/drama_backbone_test.cc" line="215" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.719" classname="DramaBackboneTest">
+      <skipped message="tests/drama_backbone_test.cc:217&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/drama_backbone_test.cc:217
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="Drama3BackboneParityTest" tests="1" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.719">
+    <testcase name="ActualGdnWeightsMatchIndependentFunctionalOracle" file="tests/drama3_backbone_parity_test.cc" line="27" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.719" classname="Drama3BackboneParityTest">
+      <skipped message="tests/drama3_backbone_parity_test.cc:30&#x0A;Set CT2_DRAMA3_BACKBONE_FIXTURE to an independent backbone fixture&#x0A;"><![CDATA[tests/drama3_backbone_parity_test.cc:30
+Set CT2_DRAMA3_BACKBONE_FIXTURE to an independent backbone fixture
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="Drama3AttentionParityTest" tests="1" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.719">
+    <testcase name="ActualBackboneAndFusedTowerWeightsMatchIndependentOracle" file="tests/drama3_attention_parity_test.cc" line="27" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.719" classname="Drama3AttentionParityTest">
+      <skipped message="tests/drama3_attention_parity_test.cc:30&#x0A;Set CT2_DRAMA3_ATTENTION_FIXTURE to an independent attention fixture&#x0A;"><![CDATA[tests/drama3_attention_parity_test.cc:30
+Set CT2_DRAMA3_ATTENTION_FIXTURE to an independent attention fixture
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="DramaTowerTest" tests="13" failures="0" disabled="0" skipped="0" errors="0" time="0.151" timestamp="2026-12-15T17:25:45.719">
+    <testcase name="IndependentBackboneEmbeddingFusion" file="tests/drama_tower_test.cc" line="106" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.719" classname="DramaTowerTest" />
+    <testcase name="TeacherPrefillUsesNextCodeAndPreviousUnseenCodes" file="tests/drama_tower_test.cc" line="116" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.719" classname="DramaTowerTest" />
+    <testcase name="GreedyAndShiftedTeacherPrefillHaveMatchingTemporalCaches" file="tests/drama_tower_test.cc" line="136" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.719" classname="DramaTowerTest" />
+    <testcase name="EosAndInputStateGuards" file="tests/drama_tower_test.cc" line="162" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.719" classname="DramaTowerTest" />
+    <testcase name="Int8EmbeddingTablesUsePerRowScales" file="tests/drama_tower_test.cc" line="181" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.719" classname="DramaTowerTest" />
+    <testcase name="SamplingDropsCrossingTokenAndKeepsHighest" file="tests/drama_tower_test.cc" line="203" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.720" classname="DramaTowerTest" />
+    <testcase name="SamplingDistributionAndSeedReproducibility" file="tests/drama_tower_test.cc" line="221" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:45.720" classname="DramaTowerTest" />
+    <testcase name="SampledEosIsNeverResampledAndCodeIdsStayInRange" file="tests/drama_tower_test.cc" line="238" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.721" classname="DramaTowerTest" />
+    <testcase name="RepetitionResamplesSemanticOnceWithinLastSixteenTokens" file="tests/drama_tower_test.cc" line="261" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.721" classname="DramaTowerTest" />
+    <testcase name="ResidualCodesAreSampledAndRequestSeedsReproduceFrames" file="tests/drama_tower_test.cc" line="297" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.722" classname="DramaTowerTest" />
+    <testcase name="SamplingRejectsInvalidOptionsAndNonfiniteLogits" file="tests/drama_tower_test.cc" line="324" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.723" classname="DramaTowerTest" />
+    <testcase name="SamplingMatchesTorchCpuReferenceStream" file="tests/drama_tower_test.cc" line="341" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:45.723" classname="DramaTowerTest" />
+    <testcase name="SamplingTiedCutoffIsSeededAndUniformWithinRetainedCandidates" file="tests/drama_tower_test.cc" line="368" status="run" result="completed" time="0.135" timestamp="2026-12-15T17:25:45.735" classname="DramaTowerTest" />
+  </testsuite>
+  <testsuite name="DramaTowerGpuTest" tests="1" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.870">
+    <testcase name="ResidentPrefillAndDecodeMatchProjectionReference" file="tests/drama_tower_test.cc" line="394" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.870" classname="DramaTowerGpuTest">
+      <skipped message="tests/drama_tower_test.cc:396&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/drama_tower_test.cc:396
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="FishDACTest" tests="6" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.870">
+    <testcase name="MatchesIndependentScalarGraphIncludingCausalDilationsAndRightCrop" file="tests/fish_dac_test.cc" line="121" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACTest" />
+    <testcase name="ZeroWeightsAndSingleFrameAreFiniteAndBounded" file="tests/fish_dac_test.cc" line="134" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACTest" />
+    <testcase name="RejectsInvalidInputShapesTypesAndNonfiniteSamples" file="tests/fish_dac_test.cc" line="142" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACTest" />
+    <testcase name="RejectsDirectPartialAndRetainedOutputAliasing" file="tests/fish_dac_test.cc" line="161" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACTest" />
+    <testcase name="RejectsMalformedWeightsAndStrides" file="tests/fish_dac_test.cc" line="177" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACTest" />
+    <testcase name="GpuWaveformMatchesCpuAndIndependentScalarReference" file="tests/fish_dac_test.cc" line="192" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACTest">
+      <skipped message="tests/fish_dac_test.cc:194&#x0A;No CUDA/HIP device&#x0A;"><![CDATA[tests/fish_dac_test.cc:194
+No CUDA/HIP device
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="FishDACParityTest" tests="1" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.870">
+    <testcase name="OfficialWaveformWeightsMatchIndependentTorchGraph" file="tests/fish_dac_parity_test.cc" line="40" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACParityTest">
+      <skipped message="tests/fish_dac_parity_test.cc:44&#x0A;Requires converted official codec and independent oracle fixture&#x0A;"><![CDATA[tests/fish_dac_parity_test.cc:44
+Requires converted official codec and independent oracle fixture
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="FishDACFullParityTest" tests="1" failures="0" disabled="0" skipped="1" errors="0" time="0." timestamp="2026-12-15T17:25:45.870">
+    <testcase name="OfficialCompleteDecoderMatchesIndependentTorchFunctionalOracle" file="tests/fish_dac_full_parity_test.cc" line="42" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACFullParityTest">
+      <skipped message="tests/fish_dac_full_parity_test.cc:46&#x0A;Requires official converted codec and full functional oracle fixture&#x0A;"><![CDATA[tests/fish_dac_full_parity_test.cc:46
+Requires official converted codec and full functional oracle fixture
+]]></skipped>
+    </testcase>
+  </testsuite>
+  <testsuite name="FishDACCodebooksTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.870">
+    <testcase name="RawVectorsBiasedProjectionsAndSumMatchIndependentScalarEquation" file="tests/fish_dac_codebooks_test.cc" line="41" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.870" classname="FishDACCodebooksTest" />
+    <testcase name="OutOfRangeCodesPreserveOutput" file="tests/fish_dac_codebooks_test.cc" line="51" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.871" classname="FishDACCodebooksTest" />
+    <testcase name="RejectsShapesTypesAndAliasing" file="tests/fish_dac_codebooks_test.cc" line="63" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.871" classname="FishDACCodebooksTest" />
+    <testcase name="RejectsMalformedOrNonfiniteWeightsAndNonfiniteResult" file="tests/fish_dac_codebooks_test.cc" line="86" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.871" classname="FishDACCodebooksTest" />
+  </testsuite>
+  <testsuite name="FishDACTransformerTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.001" timestamp="2026-12-15T17:25:45.871">
+    <testcase name="MatchesIndependentScalarAttentionRoPESwiGLUNormAndLayerScale" file="tests/fish_dac_transformer_test.cc" line="148" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.871" classname="FishDACTransformerTest" />
+    <testcase name="Window128BoundaryAndNoFutureLeakage" file="tests/fish_dac_transformer_test.cc" line="161" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:45.871" classname="FishDACTransformerTest" />
+    <testcase name="ZeroInputAndRepeatedCallsDoNotRetainState" file="tests/fish_dac_transformer_test.cc" line="189" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.872" classname="FishDACTransformerTest" />
+    <testcase name="RejectsInvalidInputAndOutputAliases" file="tests/fish_dac_transformer_test.cc" line="202" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.872" classname="FishDACTransformerTest" />
+    <testcase name="RejectsInvalidConfigurationWeightsAndBiases" file="tests/fish_dac_transformer_test.cc" line="220" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.872" classname="FishDACTransformerTest" />
+  </testsuite>
+  <testsuite name="FishDACLatentUpsampleTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.872">
+    <testcase name="IndependentDoubleEquationsForTwoBlocks" file="tests/fish_dac_upsample_test.cc" line="123" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.872" classname="FishDACLatentUpsampleTest" />
+    <testcase name="CausalPrefixAndSingleFrame" file="tests/fish_dac_upsample_test.cc" line="137" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.872" classname="FishDACLatentUpsampleTest" />
+    <testcase name="EmptyTimeAndConfigurableBlockCount" file="tests/fish_dac_upsample_test.cc" line="150" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.872" classname="FishDACLatentUpsampleTest" />
+    <testcase name="RejectsInvalidParametersAndShapes" file="tests/fish_dac_upsample_test.cc" line="161" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.872" classname="FishDACLatentUpsampleTest" />
+    <testcase name="RejectsAliasingAndInvalidInputWithoutChangingOutput" file="tests/fish_dac_upsample_test.cc" line="171" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.873" classname="FishDACLatentUpsampleTest" />
+  </testsuite>
+  <testsuite name="FishDACLatentResamplerTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.873">
+    <testcase name="DownsamplesWithoutDiscardingOddFrames" file="tests/fish_dac_upsample_test.cc" line="191" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.873" classname="FishDACLatentResamplerTest" />
+  </testsuite>
+  <testsuite name="Conv1DDilationTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.873">
+    <testcase name="ScalarReferenceWithGroupsPaddingAndStride" file="tests/conv1d_dilation_test.cc" line="42" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.873" classname="Conv1DDilationTest" />
+    <testcase name="QuantizedWeightsRetainDilatedGroupedBehavior" file="tests/conv1d_dilation_test.cc" line="83" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.873" classname="Conv1DDilationTest" />
+  </testsuite>
+  <testsuite name="CpuCachingAllocatorTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.873">
+    <testcase name="ReusesBlocksWithinCap" file="tests/cpu_allocator_test.cc" line="30" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.873" classname="CpuCachingAllocatorTest" />
+    <testcase name="ClearsIdleBlocksAndRetriesOnce" file="tests/cpu_allocator_test.cc" line="48" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="CpuCachingAllocatorTest" />
+  </testsuite>
+  <testsuite name="LayerTest" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.874">
+    <testcase name="MakeRelativePositions1D" file="tests/layers_test.cc" line="8" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="LayerTest" />
+    <testcase name="MakeRelativePositions2D" file="tests/layers_test.cc" line="14" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="LayerTest" />
+    <testcase name="MakeAsymmetricRelativePositions2D" file="tests/layers_test.cc" line="24" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="LayerTest" />
+    <testcase name="Padder" file="tests/layers_test.cc" line="253" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="LayerTest" />
+    <testcase name="PadderToMultiple" file="tests/layers_test.cc" line="269" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="LayerTest" />
+    <testcase name="PadderIgnore" file="tests/layers_test.cc" line="283" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="LayerTest" />
+    <testcase name="PositionEncoderNoSharedState" file="tests/layers_test.cc" line="296" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.874" classname="LayerTest" />
+  </testsuite>
+  <testsuite name="MPSLayerTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.059" timestamp="2026-12-15T17:25:45.874">
+    <testcase name="QuantizedDenseAppliesItsActivation" file="tests/layers_test.cc" line="347" status="run" result="completed" time="0.059" timestamp="2026-12-15T17:25:45.874" classname="MPSLayerTest" />
+  </testsuite>
+  <testsuite name="ModelTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0.02" timestamp="2026-12-15T17:25:45.935">
+    <testcase name="ContainsModel" file="tests/model_test.cc" line="8" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.935" classname="ModelTest" />
+    <testcase name="RejectsSerializedVariableZeroDimension" file="tests/model_test.cc" line="12" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.935" classname="ModelTest" />
+    <testcase name="UpdateDecoderOutputLayer" file="tests/model_test.cc" line="28" status="run" result="completed" time="0.005" timestamp="2026-12-15T17:25:45.935" classname="ModelTest" />
+    <testcase name="LayerExists" file="tests/model_test.cc" line="69" status="run" result="completed" time="0.003" timestamp="2026-12-15T17:25:45.941" classname="ModelTest" />
+    <testcase name="EncoderDecoderNoLength" file="tests/model_test.cc" line="76" status="run" result="completed" time="0.005" timestamp="2026-12-15T17:25:45.944" classname="ModelTest" />
+    <testcase name="DecoderIterativeSequence" file="tests/model_test.cc" line="116" status="run" result="completed" time="0.004" timestamp="2026-12-15T17:25:45.951" classname="ModelTest" />
+  </testsuite>
+  <testsuite name="StorageViewTest" tests="22" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:45.955">
+    <testcase name="ZeroDim" file="tests/storage_view_test.cc" line="7" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.955" classname="StorageViewTest" />
+    <testcase name="InvalidNegativeDim" file="tests/storage_view_test.cc" line="23" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.955" classname="StorageViewTest" />
+    <testcase name="InvalidNegativeIndex" file="tests/storage_view_test.cc" line="28" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.955" classname="StorageViewTest" />
+    <testcase name="ReserveByteSizeOverflow" file="tests/storage_view_test.cc" line="33" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.955" classname="StorageViewTest" />
+    <testcase name="ReserveNegativeSize" file="tests/storage_view_test.cc" line="49" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="InvalidReservePreservesStorage" file="tests/storage_view_test.cc" line="55" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="ReserveWithinCapacity" file="tests/storage_view_test.cc" line="70" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="BoolOperator" file="tests/storage_view_test.cc" line="88" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="Reshape" file="tests/storage_view_test.cc" line="95" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="ExpandDimsAndSqueeze" file="tests/storage_view_test.cc" line="110" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="OverflowingShapeThrows" file="tests/storage_view_test.cc" line="196" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="OverflowingReshapeThrows" file="tests/storage_view_test.cc" line="203" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="ZeroDimIsValidWhateverItsPosition" file="tests/storage_view_test.cc" line="208" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="ZeroDimDoesNotSkipNegativeCheck" file="tests/storage_view_test.cc" line="224" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="UnknownDimWithZeroDimThrows" file="tests/storage_view_test.cc" line="232" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="GrowRejectsNegativeIncrement" file="tests/storage_view_test.cc" line="240" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="GrowRejectsAdditionOverflow" file="tests/storage_view_test.cc" line="259" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="GrowingToAnUnallocatableSizeIsRejected" file="tests/storage_view_test.cc" line="278" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="GrowIncreasesShape" file="tests/storage_view_test.cc" line="287" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="ShrinkRejectsNegativeDecrement" file="tests/storage_view_test.cc" line="307" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="ShrinkRejectsUnderflow" file="tests/storage_view_test.cc" line="327" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+    <testcase name="ShrinkDecreasesShape" file="tests/storage_view_test.cc" line="349" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="StorageViewTest" />
+  </testsuite>
+  <testsuite name="OpTest" tests="51" failures="0" disabled="0" skipped="0" errors="0" time="0.151" timestamp="2026-12-15T17:25:45.956">
+    <testcase name="Transpose1D" file="tests/ops_test.cc" line="23" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="Squeeze" file="tests/ops_test.cc" line="30" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="Unsqueeze" file="tests/ops_test.cc" line="40" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="SplitNoCopyInvalidArgument" file="tests/ops_test.cc" line="52" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="GemmInt16" file="tests/ops_test.cc" line="114" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="QuantizeINT16" file="tests/ops_test.cc" line="126" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="Conv1DDilationCPU" file="tests/ops_test.cc" line="1710" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="SnakeAnalyticalAndChannelBroadcast" file="tests/ops_test.cc" line="2876" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="SnakeIndependentDoublePrecisionEquation" file="tests/ops_test.cc" line="2889" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="SnakeZeroAndTinyAlpha" file="tests/ops_test.cc" line="2899" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="SnakeParallelChannelBoundaries" file="tests/ops_test.cc" line="2907" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:45.956" classname="OpTest" />
+    <testcase name="SnakeEmptyTime" file="tests/ops_test.cc" line="2958" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.957" classname="OpTest" />
+    <testcase name="SnakeInvalidShapeAndDtype" file="tests/ops_test.cc" line="2967" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.957" classname="OpTest" />
+    <testcase name="SnakeRejectsAliasingIncludingClearedOutput" file="tests/ops_test.cc" line="2979" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.957" classname="OpTest" />
+    <testcase name="LSTMCellRejectsInvalidShapesBeforeResize" file="tests/ops_test.cc" line="3028" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.957" classname="OpTest" />
+    <testcase name="LSTMCellRejectsUnsafeOverlap" file="tests/ops_test.cc" line="3046" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.957" classname="OpTest" />
+    <testcase name="Pad1DRejectsNonFloat32" file="tests/ops_test.cc" line="3122" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKAnalyticSelectedSoftmax" file="tests/ops_test.cc" line="3200" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKNonfiniteLogits" file="tests/ops_test.cc" line="3246" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKDeterministicTiesAndSingleExpert" file="tests/ops_test.cc" line="3257" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKLargeFiniteLogits" file="tests/ops_test.cc" line="3270" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKIndependentFullSoftmaxAndRowPermutation" file="tests/ops_test.cc" line="3282" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKEmptyRows" file="tests/ops_test.cc" line="3315" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKValidation" file="tests/ops_test.cc" line="3323" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="MoeTopKRetainedCapacityAliasing" file="tests/ops_test.cc" line="3335" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="DequantizeFP8EveryFiniteEncodingAndSignedBytes" file="tests/ops_test.cc" line="3365" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="DequantizeFP8EdgeBlocksAndFloat32ScaleMultiplication" file="tests/ops_test.cc" line="3388" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="DequantizeFP8RejectsMalformedShapesTypesAndAliasing" file="tests/ops_test.cc" line="3398" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="CausalDepthwiseConv1DAnalyticalNonzeroHistory" file="tests/ops_test.cc" line="3449" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="CausalDepthwiseConv1DBatchChannelBiasAndSilu" file="tests/ops_test.cc" line="3459" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="CausalDepthwiseConv1DKernelOneAndEmptyTime" file="tests/ops_test.cc" line="3472" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="CausalDepthwiseConv1DGuards" file="tests/ops_test.cc" line="3485" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="CausalDepthwiseConv1DAliasingRetainedAllocations" file="tests/ops_test.cc" line="3497" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DScattersOverlappingKernelWithoutReversal" file="tests/ops_test.cc" line="3510" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DSumsInputChannelsAndAddsBiasOnceForEachBatch" file="tests/ops_test.cc" line="3518" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DGroupsDoNotMixChannels" file="tests/ops_test.cc" line="3527" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DDilationPaddingAndOutputPadding" file="tests/ops_test.cc" line="3536" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DOutputPaddingCanBeSmallerThanDilationOnly" file="tests/ops_test.cc" line="3545" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DRejectsInvalidParameters" file="tests/ops_test.cc" line="3551" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DRejectsInvalidShapesTypesAndLengths" file="tests/ops_test.cc" line="3560" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DRejectsDirectAndPartialOutputAliasing" file="tests/ops_test.cc" line="3579" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="ConvTranspose1DRejectsAliasingInRetainedOutputCapacity" file="tests/ops_test.cc" line="3589" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="GatedDeltaNetDecaysStateBeforeComputingResidual" file="tests/ops_test.cc" line="3657" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="GatedDeltaNetConsecutiveValueHeadsShareKeysAndQueries" file="tests/ops_test.cc" line="3672" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="GatedDeltaNetPrefillMatchesSingleStepsWithNonzeroState" file="tests/ops_test.cc" line="3685" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="GatedDeltaNetRejectsInvalidShapesAndTypes" file="tests/ops_test.cc" line="3726" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="GatedDeltaNetRejectsAliasingIncludingPartialOverlap" file="tests/ops_test.cc" line="3747" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.958" classname="OpTest" />
+    <testcase name="GatedDeltaNetRejectsAliasesIntoClearedOutputWithoutMutation" file="tests/ops_test.cc" line="3762" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.959" classname="OpTest" />
+    <testcase name="GatedDeltaNetEmptyTimePreservesState" file="tests/ops_test.cc" line="3785" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.959" classname="OpTest" />
+    <testcase name="GatedDeltaNetMatchesIndependentDenseTransitionReference" file="tests/ops_test.cc" line="3798" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:45.959" classname="OpTest" />
+    <testcase name="CausalDepthwiseConv1DTiledMatchesScalar" file="tests/ops_test.cc" line="3854" status="run" result="completed" time="0.148" timestamp="2026-12-15T17:25:45.959" classname="OpTest" />
+  </testsuite>
+  <testsuite name="OpDeviceTest" tests="7" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:46.107">
+    <testcase name="SplitInvalidSize" file="tests/ops_test.cc" line="56" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="OpDeviceTest" />
+    <testcase name="SplitInvalidNumSplits" file="tests/ops_test.cc" line="62" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="OpDeviceTest" />
+    <testcase name="SplitInvalidNumOutputs" file="tests/ops_test.cc" line="68" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="OpDeviceTest" />
+    <testcase name="GatherInPlaceStrictlyIncreasing" file="tests/ops_test.cc" line="74" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="OpDeviceTest" />
+    <testcase name="GatherInPlaceIncreasing" file="tests/ops_test.cc" line="84" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="OpDeviceTest" />
+    <testcase name="GatherInPlaceDecreasing" file="tests/ops_test.cc" line="94" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="OpDeviceTest" />
+    <testcase name="GatherInPlaceLarger" file="tests/ops_test.cc" line="104" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="OpDeviceTest" />
+  </testsuite>
+  <testsuite name="MPSBackendTest" tests="28" failures="0" disabled="0" skipped="0" errors="0" time="1.177" timestamp="2026-12-15T17:25:46.107">
+    <testcase name="DeviceSynchronizeWaitsForAnotherThreadsWork" file="tests/ops_test.cc" line="1889" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:46.107" classname="MPSBackendTest" />
+    <testcase name="DeviceSynchronizeIsSafeDuringConcurrentEncoding" file="tests/ops_test.cc" line="1919" status="run" result="completed" time="0.506" timestamp="2026-12-15T17:25:46.108" classname="MPSBackendTest" />
+    <testcase name="ConcurrentGemmFloat16WithTheSameShape" file="tests/ops_test.cc" line="2063" status="run" result="completed" time="0.149" timestamp="2026-12-15T17:25:46.615" classname="MPSBackendTest" />
+    <testcase name="ConcurrentGemmFloat32WithTheSameShape" file="tests/ops_test.cc" line="2067" status="run" result="completed" time="0.151" timestamp="2026-12-15T17:25:46.764" classname="MPSBackendTest" />
+    <testcase name="ConcurrentBatchedMatMulFloat16WithTheSameShape" file="tests/ops_test.cc" line="2071" status="run" result="completed" time="0.285" timestamp="2026-12-15T17:25:46.916" classname="MPSBackendTest" />
+    <testcase name="ActiveTemporaryFreesAreProcessedAfterCompletion" file="tests/ops_test.cc" line="2075" status="run" result="completed" time="0.009" timestamp="2026-12-15T17:25:47.201" classname="MPSBackendTest" />
+    <testcase name="BatchesDependentComputeDispatches" file="tests/ops_test.cc" line="2097" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.211" classname="MPSBackendTest" />
+    <testcase name="WeightOnlyInt8DenseFloat16MatchesReference" file="tests/ops_test.cc" line="2108" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.211" classname="MPSBackendTest" />
+    <testcase name="LayerNormParallelReductionIsStable" file="tests/ops_test.cc" line="2165" status="run" result="completed" time="0.006" timestamp="2026-12-15T17:25:47.212" classname="MPSBackendTest" />
+    <testcase name="WhisperSizedFloat16LayerNormFeedsDependentDispatch" file="tests/ops_test.cc" line="2195" status="run" result="completed" time="0.025" timestamp="2026-12-15T17:25:47.218" classname="MPSBackendTest" />
+    <testcase name="FusedBiasResidualLayerNormMatchesMaterializedFloat16" file="tests/ops_test.cc" line="2232" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.243" classname="MPSBackendTest" />
+    <testcase name="DecodeGemmFloat16OddShapeAlphaBeta" file="tests/ops_test.cc" line="2276" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.244" classname="MPSBackendTest" />
+    <testcase name="Beam5GemmFloat16AlphaBetaAndTail" file="tests/ops_test.cc" line="2302" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.245" classname="MPSBackendTest" />
+    <testcase name="Beam5GemmFloat16FusedEpilogue" file="tests/ops_test.cc" line="2329" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.245" classname="MPSBackendTest" />
+    <testcase name="DecodeGemmFloat16NonTransposedWeight" file="tests/ops_test.cc" line="2366" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.246" classname="MPSBackendTest" />
+    <testcase name="DecodeGemmFloat16FeedsDependentDispatches" file="tests/ops_test.cc" line="2388" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.246" classname="MPSBackendTest" />
+    <testcase name="ColdDecodeGemmChainMatchesCPU" file="tests/ops_test.cc" line="2435" status="run" result="completed" time="0.011" timestamp="2026-12-15T17:25:47.246" classname="MPSBackendTest" />
+    <testcase name="DeferredTemporaryFeedsDependentGemm" file="tests/ops_test.cc" line="2484" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.257" classname="MPSBackendTest" />
+    <testcase name="TopKFloat16TieUsesFirstIndex" file="tests/ops_test.cc" line="2520" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.259" classname="MPSBackendTest" />
+    <testcase name="FusedBeamSearchTopKMatchesMaterializedFloat16" file="tests/ops_test.cc" line="2531" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.259" classname="MPSBackendTest" />
+    <testcase name="FusedBeamSearchTopKSupportsBeam5" file="tests/ops_test.cc" line="2582" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.260" classname="MPSBackendTest" />
+    <testcase name="FusedBeamSearchTopKWithExhaustedCandidates" file="tests/ops_test.cc" line="2635" status="run" result="completed" time="0.022" timestamp="2026-12-15T17:25:47.261" classname="MPSBackendTest" />
+    <testcase name="BatchedDecodeGemmBroadcastAndInteriorOffsets" file="tests/ops_test.cc" line="2712" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.283" classname="MPSBackendTest" />
+    <testcase name="FusedAttentionFloat16MatchesMaterializedPath" file="tests/ops_test.cc" line="2750" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.283" classname="MPSBackendTest" />
+    <testcase name="SupportsBF16AndINT8Gemm" file="tests/ops_test.cc" line="2805" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.284" classname="MPSBackendTest" />
+    <testcase name="AutoComputeTypePrefersFloat16" file="tests/ops_test.cc" line="2819" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.284" classname="MPSBackendTest" />
+    <testcase name="Int8ComputeTypesPreferFloat16Execution" file="tests/ops_test.cc" line="2827" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.284" classname="MPSBackendTest" />
+    <testcase name="GumbelMaxBF16ProducesValidUniqueIndices" file="tests/ops_test.cc" line="2840" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.284" classname="MPSBackendTest" />
+  </testsuite>
+  <testsuite name="CPUPrimitiveTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:47.285">
+    <testcase name="Sqr" file="tests/primitives_test.cc" line="112" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.285" classname="CPUPrimitiveTest" />
+  </testsuite>
+  <testsuite name="MPSPrimitiveTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:47.285">
+    <testcase name="PenalizePreviousTokensFloat16OddLength" file="tests/primitives_test.cc" line="150" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.285" classname="MPSPrimitiveTest" />
+  </testsuite>
+  <testsuite name="TranslatorTest" tests="24" failures="0" disabled="0" skipped="0" errors="0" time="0.334" timestamp="2026-12-15T17:25:47.285">
+    <testcase name="MPSFloat32GreedyMatchesCPU" file="tests/translator_test.cc" line="107" status="run" result="completed" time="0.034" timestamp="2026-12-15T17:25:47.285" classname="TranslatorTest" />
+    <testcase name="MPSFloat16GreedyMatchesCPU" file="tests/translator_test.cc" line="120" status="run" result="completed" time="0.031" timestamp="2026-12-15T17:25:47.319" classname="TranslatorTest" />
+    <testcase name="TranslateEmptyBatch" file="tests/translator_test.cc" line="408" status="run" result="completed" time="0.003" timestamp="2026-12-15T17:25:47.351" classname="TranslatorTest" />
+    <testcase name="TranslateBatchWithEmptySource" file="tests/translator_test.cc" line="438" status="run" result="completed" time="0.014" timestamp="2026-12-15T17:25:47.354" classname="TranslatorTest" />
+    <testcase name="TranslateBatchWithOnlyEmptySource" file="tests/translator_test.cc" line="451" status="run" result="completed" time="0.003" timestamp="2026-12-15T17:25:47.369" classname="TranslatorTest" />
+    <testcase name="TranslateEmptySourceWithoutScore" file="tests/translator_test.cc" line="460" status="run" result="completed" time="0.003" timestamp="2026-12-15T17:25:47.373" classname="TranslatorTest" />
+    <testcase name="TranslateBatchWithHardPrefixAndEmpty" file="tests/translator_test.cc" line="467" status="run" result="completed" time="0.015" timestamp="2026-12-15T17:25:47.376" classname="TranslatorTest" />
+    <testcase name="TranslateBatchWithStronglyBiasedPrefix" file="tests/translator_test.cc" line="490" status="run" result="completed" time="0.016" timestamp="2026-12-15T17:25:47.392" classname="TranslatorTest" />
+    <testcase name="TranslateBatchWithWeaklyBiasedPrefix" file="tests/translator_test.cc" line="514" status="run" result="completed" time="0.015" timestamp="2026-12-15T17:25:47.408" classname="TranslatorTest" />
+    <testcase name="TranslatePrefixWithLargeBeam" file="tests/translator_test.cc" line="752" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:47.424" classname="TranslatorTest" />
+    <testcase name="AlternativesFromPrefix" file="tests/translator_test.cc" line="765" status="run" result="completed" time="0.015" timestamp="2026-12-15T17:25:47.437" classname="TranslatorTest" />
+    <testcase name="AlternativesFromPrefixMinExpansionProb" file="tests/translator_test.cc" line="790" status="run" result="completed" time="0.013" timestamp="2026-12-15T17:25:47.453" classname="TranslatorTest" />
+    <testcase name="AlternativesFromPrefixBatch" file="tests/translator_test.cc" line="807" status="run" result="completed" time="0.021" timestamp="2026-12-15T17:25:47.467" classname="TranslatorTest" />
+    <testcase name="AlternativesFromScratch" file="tests/translator_test.cc" line="827" status="run" result="completed" time="0.015" timestamp="2026-12-15T17:25:47.488" classname="TranslatorTest" />
+    <testcase name="AlternativesFromScratchBatch" file="tests/translator_test.cc" line="838" status="run" result="completed" time="0.023" timestamp="2026-12-15T17:25:47.504" classname="TranslatorTest" />
+    <testcase name="AlternativesFromFullTarget" file="tests/translator_test.cc" line="857" status="run" result="completed" time="0.008" timestamp="2026-12-15T17:25:47.528" classname="TranslatorTest" />
+    <testcase name="AlternativesMaxDecodingLength" file="tests/translator_test.cc" line="868" status="run" result="completed" time="0.011" timestamp="2026-12-15T17:25:47.537" classname="TranslatorTest" />
+    <testcase name="InvalidNumHypotheses" file="tests/translator_test.cc" line="902" status="run" result="completed" time="0.004" timestamp="2026-12-15T17:25:47.548" classname="TranslatorTest" />
+    <testcase name="Patience" file="tests/translator_test.cc" line="910" status="run" result="completed" time="0.013" timestamp="2026-12-15T17:25:47.553" classname="TranslatorTest" />
+    <testcase name="IgnoreScore" file="tests/translator_test.cc" line="921" status="run" result="completed" time="0.007" timestamp="2026-12-15T17:25:47.566" classname="TranslatorTest" />
+    <testcase name="SameBeamAndGreedyScore" file="tests/translator_test.cc" line="932" status="run" result="completed" time="0.016" timestamp="2026-12-15T17:25:47.574" classname="TranslatorTest" />
+    <testcase name="BeamSizeLargerThanVocabSize" file="tests/translator_test.cc" line="944" status="run" result="completed" time="0.016" timestamp="2026-12-15T17:25:47.590" classname="TranslatorTest" />
+    <testcase name="Scoring" file="tests/translator_test.cc" line="969" status="run" result="completed" time="0.006" timestamp="2026-12-15T17:25:47.607" classname="TranslatorTest" />
+    <testcase name="ScoringMaxInputLength" file="tests/translator_test.cc" line="1001" status="run" result="completed" time="0.005" timestamp="2026-12-15T17:25:47.614" classname="TranslatorTest" />
+  </testsuite>
+  <testsuite name="BufferedTranslationWrapperTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.02" timestamp="2026-12-15T17:25:47.619">
+    <testcase name="Basic" file="tests/translator_test.cc" line="955" status="run" result="completed" time="0.02" timestamp="2026-12-15T17:25:47.619" classname="BufferedTranslationWrapperTest" />
+  </testsuite>
+  <testsuite name="MPSCommandErrorTest" tests="10" failures="0" disabled="0" skipped="0" errors="0" time="0.177" timestamp="2026-12-15T17:25:47.640">
+    <testcase name="ErrorIsRaisedOnTheThreadThatOwnsIt" file="tests/mps_error_test.cc" line="151" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.640" classname="MPSCommandErrorTest" />
+    <testcase name="ErrorIsRaisedByTheNextEncodingOperation" file="tests/mps_error_test.cc" line="176" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.640" classname="MPSCommandErrorTest" />
+    <testcase name="ErrorIsReportedOnce" file="tests/mps_error_test.cc" line="191" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.641" classname="MPSCommandErrorTest" />
+    <testcase name="DeviceSynchronizationReportsAnErrorOnce" file="tests/mps_error_test.cc" line="213" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.641" classname="MPSCommandErrorTest" />
+    <testcase name="DeviceSynchronizationReportsEachErrorOnce" file="tests/mps_error_test.cc" line="229" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.642" classname="MPSCommandErrorTest" />
+    <testcase name="IdleSynchronizationKeepsTheError" file="tests/mps_error_test.cc" line="260" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.642" classname="MPSCommandErrorTest" />
+    <testcase name="IdleWorkerSurvivesAnErrorAndRaisesItLater" file="tests/mps_error_test.cc" line="291" status="run" result="completed" time="0.112" timestamp="2026-12-15T17:25:47.643" classname="MPSCommandErrorTest" />
+    <testcase name="TranslatorRaisesAnErrorFoundWhileIdleInItsNextBatch" file="tests/mps_error_test.cc" line="326" status="run" result="completed" time="0.056" timestamp="2026-12-15T17:25:47.756" classname="MPSCommandErrorTest" />
+    <testcase name="ModelDestroyedWithAPendingErrorKeepsTheError" file="tests/mps_error_test.cc" line="352" status="run" result="completed" time="0.004" timestamp="2026-12-15T17:25:47.813" classname="MPSCommandErrorTest" />
+    <testcase name="ErrorCanBeRecordedAfterItsStreamIsGone" file="tests/mps_error_test.cc" line="384" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.817" classname="MPSCommandErrorTest" />
+  </testsuite>
+  <testsuite name="CPU/WindowAttentionTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:47.817">
+    <testcase name="SoftcapPrecedesWindowAndCausalMask/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/attention_test.cc" line="10" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.817" classname="CPU/WindowAttentionTest" />
+  </testsuite>
+  <testsuite name="MPS/WindowAttentionTest" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.001" timestamp="2026-12-15T17:25:47.817">
+    <testcase name="SoftcapPrecedesWindowAndCausalMask/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/attention_test.cc" line="10" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.817" classname="MPS/WindowAttentionTest" />
+  </testsuite>
+  <testsuite name="CPU/MergedAttentionTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:47.819">
+    <testcase name="PaddedBatchWithBeams/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/attention_test.cc" line="277" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.819" classname="CPU/MergedAttentionTest" />
+    <testcase name="PaddedCausalPrefixWithWindow/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/attention_test.cc" line="340" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.820" classname="CPU/MergedAttentionTest" />
+  </testsuite>
+  <testsuite name="MPS/MergedAttentionTest" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.003" timestamp="2026-12-15T17:25:47.820">
+    <testcase name="PaddedBatchWithBeams/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/attention_test.cc" line="277" status="run" result="completed" time="0.002" timestamp="2026-12-15T17:25:47.820" classname="MPS/MergedAttentionTest" />
+    <testcase name="PaddedCausalPrefixWithWindow/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/attention_test.cc" line="340" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.823" classname="MPS/MergedAttentionTest" />
+  </testsuite>
+  <testsuite name="CPU/LayerDeviceFPTest" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:47.823">
+    <testcase name="Alibi/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/layers_test.cc" line="34" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.823" classname="CPU/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbedding/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/layers_test.cc" line="108" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.823" classname="CPU/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbeddingAttentionScaling/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/layers_test.cc" line="193" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.824" classname="CPU/LayerDeviceFPTest" />
+  </testsuite>
+  <testsuite name="MPS/LayerDeviceFPTest" tests="9" failures="0" disabled="0" skipped="0" errors="0" time="0.011" timestamp="2026-12-15T17:25:47.824">
+    <testcase name="Alibi/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/layers_test.cc" line="34" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.824" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="Alibi/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/layers_test.cc" line="34" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.825" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="Alibi/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3C&gt;" file="tests/layers_test.cc" line="34" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.826" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbedding/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/layers_test.cc" line="108" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.827" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbedding/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/layers_test.cc" line="108" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.828" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbedding/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3C&gt;" file="tests/layers_test.cc" line="108" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.829" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbeddingAttentionScaling/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/layers_test.cc" line="193" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.831" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbeddingAttentionScaling/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/layers_test.cc" line="193" status="run" result="completed" time="0.002" timestamp="2026-12-15T17:25:47.832" classname="MPS/LayerDeviceFPTest" />
+    <testcase name="RotaryEmbeddingAttentionScaling/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3C&gt;" file="tests/layers_test.cc" line="193" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.834" classname="MPS/LayerDeviceFPTest" />
+  </testsuite>
+  <testsuite name="CPU/StorageViewDeviceTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:47.836">
+    <testcase name="ToDeviceReturnsIndependentStorage/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/storage_view_test.cc" line="135" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/StorageViewDeviceTest" />
+    <testcase name="ToDevicePreservesEmptyStorage/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/storage_view_test.cc" line="147" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/StorageViewDeviceTest" />
+    <testcase name="StorageOutlivesAllocatingThread/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/storage_view_test.cc" line="157" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/StorageViewDeviceTest" />
+    <testcase name="HalfConversion/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/storage_view_test.cc" line="178" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/StorageViewDeviceTest" />
+  </testsuite>
+  <testsuite name="MPS/StorageViewDeviceTest" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:47.836">
+    <testcase name="ToDeviceReturnsIndependentStorage/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/storage_view_test.cc" line="135" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="MPS/StorageViewDeviceTest" />
+    <testcase name="ToDevicePreservesEmptyStorage/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/storage_view_test.cc" line="147" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="MPS/StorageViewDeviceTest" />
+    <testcase name="StorageOutlivesAllocatingThread/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/storage_view_test.cc" line="157" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="MPS/StorageViewDeviceTest" />
+    <testcase name="HalfConversion/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/storage_view_test.cc" line="178" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="MPS/StorageViewDeviceTest" />
+  </testsuite>
+  <testsuite name="CPU/OpDeviceFPTest" tests="45" failures="0" disabled="0" skipped="0" errors="0" time="0.505" timestamp="2026-12-15T17:25:47.836">
+    <testcase name="MedianFilter/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="145" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="MedianFilterShortAxis/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="166" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Gemm/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="604" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="GemmBias/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="658" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="GemmResidual/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="GemmGELU/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="711" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="TopK/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="784" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="TopKWithExhaustedCandidates/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="800" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:47.836" classname="CPU/OpDeviceFPTest" />
+    <testcase name="TopPMask/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="910" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.838" classname="CPU/OpDeviceFPTest" />
+    <testcase name="TimestampRules/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="929" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.838" classname="CPU/OpDeviceFPTest" />
+    <testcase name="TimestampRulesLargeAndExtreme/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="961" status="run" result="completed" time="0.025" timestamp="2026-12-15T17:25:47.838" classname="CPU/OpDeviceFPTest" />
+    <testcase name="SoftMax/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1021" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.863" classname="CPU/OpDeviceFPTest" />
+    <testcase name="LogSoftMax/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1038" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.863" classname="CPU/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMax/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1055" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.863" classname="CPU/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMaxTriangular/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1071" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.863" classname="CPU/OpDeviceFPTest" />
+    <testcase name="LayerNorm/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1110" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.863" classname="CPU/OpDeviceFPTest" />
+    <testcase name="LayerNormAxis/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1127" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.864" classname="CPU/OpDeviceFPTest" />
+    <testcase name="RMSNorm/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1150" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:47.864" classname="CPU/OpDeviceFPTest" />
+    <testcase name="RMSNormWidthsAndInPlace/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1166" status="run" result="completed" time="0.475" timestamp="2026-12-15T17:25:47.864" classname="CPU/OpDeviceFPTest" />
+    <testcase name="DequantizeGemmOutputBiasReLU/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1207" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.339" classname="CPU/OpDeviceFPTest" />
+    <testcase name="QuantizeDequantizeINT8RoundTrip/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1290" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.339" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Multinomial/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1307" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:48.339" classname="CPU/OpDeviceFPTest" />
+    <testcase name="ReLU/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1385" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="GELU/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1396" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="GELUTanh/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1407" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="GELUTanhLargeFiniteInputs/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1419" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="GELUSigmoid/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1464" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Sigmoid/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1476" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Swish/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1487" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Tanh/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1498" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="TanhLargeFiniteInputs/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1511" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Log/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1530" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="LogLimits/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1546" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1D/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1619" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DNoBias/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1637" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DPadding/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1654" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DStride/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DPaddingAndStride/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1692" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DDilation/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1726" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DGELU/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1743" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBias/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1763" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBiasQuantized/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1788" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="Conv1DGroup/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1828" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="BiasAddGELU/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1858" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+    <testcase name="BiasAddAxisGELU/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1873" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="CPU/OpDeviceFPTest" />
+  </testsuite>
+  <testsuite name="MPS/OpDeviceFPTest" tests="135" failures="0" disabled="0" skipped="0" errors="0" time="6.95" timestamp="2026-12-15T17:25:48.341">
+    <testcase name="MedianFilter/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="145" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.341" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MedianFilter/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="145" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.342" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MedianFilter/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="145" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.342" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MedianFilterShortAxis/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="166" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.342" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MedianFilterShortAxis/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="166" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.343" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MedianFilterShortAxis/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="166" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.343" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Gemm/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="604" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:48.343" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Gemm/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="604" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:48.345" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Gemm/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="604" status="run" result="completed" time="0.002" timestamp="2026-12-15T17:25:48.346" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmBias/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="658" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.348" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmBias/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="658" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.349" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmBias/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="658" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.349" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmResidual/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.349" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmResidual/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.350" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmResidual/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.350" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmGELU/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="711" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.351" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmGELU/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="711" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:48.351" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GemmGELU/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="711" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.353" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopK/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="784" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.354" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopK/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="784" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.354" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopK/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="784" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.354" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopKWithExhaustedCandidates/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="800" status="run" result="completed" time="0.022" timestamp="2026-12-15T17:25:48.354" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopKWithExhaustedCandidates/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="800" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:48.377" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopKWithExhaustedCandidates/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="800" status="run" result="completed" time="0.013" timestamp="2026-12-15T17:25:48.389" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopPMask/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="910" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.402" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopPMask/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="910" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.403" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TopPMask/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="910" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.403" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TimestampRules/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="929" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.403" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TimestampRules/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="929" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.404" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TimestampRules/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="929" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.404" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TimestampRulesLargeAndExtreme/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="961" status="run" result="completed" time="0.044" timestamp="2026-12-15T17:25:48.405" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TimestampRulesLargeAndExtreme/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="961" status="run" result="completed" time="0.049" timestamp="2026-12-15T17:25:48.449" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TimestampRulesLargeAndExtreme/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="961" status="run" result="completed" time="0.043" timestamp="2026-12-15T17:25:48.498" classname="MPS/OpDeviceFPTest" />
+    <testcase name="SoftMax/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1021" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.541" classname="MPS/OpDeviceFPTest" />
+    <testcase name="SoftMax/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1021" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.542" classname="MPS/OpDeviceFPTest" />
+    <testcase name="SoftMax/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1021" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.542" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LogSoftMax/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1038" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.543" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LogSoftMax/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1038" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.543" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LogSoftMax/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1038" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.544" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMax/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1055" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.544" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMax/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1055" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.545" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMax/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1055" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.545" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMaxTriangular/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1071" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.545" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMaxTriangular/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1071" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.545" classname="MPS/OpDeviceFPTest" />
+    <testcase name="MaskedSoftMaxTriangular/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1071" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.546" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LayerNorm/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1110" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.546" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LayerNorm/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1110" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.546" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LayerNorm/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1110" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.547" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LayerNormAxis/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1127" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.547" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LayerNormAxis/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1127" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.548" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LayerNormAxis/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1127" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.548" classname="MPS/OpDeviceFPTest" />
+    <testcase name="RMSNorm/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1150" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.548" classname="MPS/OpDeviceFPTest" />
+    <testcase name="RMSNorm/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1150" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.548" classname="MPS/OpDeviceFPTest" />
+    <testcase name="RMSNorm/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1150" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:48.549" classname="MPS/OpDeviceFPTest" />
+    <testcase name="RMSNormWidthsAndInPlace/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1166" status="run" result="completed" time="0.771" timestamp="2026-12-15T17:25:48.549" classname="MPS/OpDeviceFPTest" />
+    <testcase name="RMSNormWidthsAndInPlace/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1166" status="run" result="completed" time="0.787" timestamp="2026-12-15T17:25:49.320" classname="MPS/OpDeviceFPTest" />
+    <testcase name="RMSNormWidthsAndInPlace/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1166" status="run" result="completed" time="0.775" timestamp="2026-12-15T17:25:50.108" classname="MPS/OpDeviceFPTest" />
+    <testcase name="DequantizeGemmOutputBiasReLU/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1207" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:50.883" classname="MPS/OpDeviceFPTest" />
+    <testcase name="DequantizeGemmOutputBiasReLU/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1207" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:50.884" classname="MPS/OpDeviceFPTest" />
+    <testcase name="DequantizeGemmOutputBiasReLU/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1207" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:50.884" classname="MPS/OpDeviceFPTest" />
+    <testcase name="QuantizeDequantizeINT8RoundTrip/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1290" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:50.885" classname="MPS/OpDeviceFPTest" />
+    <testcase name="QuantizeDequantizeINT8RoundTrip/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1290" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:50.885" classname="MPS/OpDeviceFPTest" />
+    <testcase name="QuantizeDequantizeINT8RoundTrip/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1290" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:50.885" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Multinomial/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1307" status="run" result="completed" time="1.719" timestamp="2026-12-15T17:25:50.886" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Multinomial/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1307" status="run" result="completed" time="1.286" timestamp="2026-12-15T17:25:52.605" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Multinomial/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1307" status="run" result="completed" time="1.368" timestamp="2026-12-15T17:25:53.892" classname="MPS/OpDeviceFPTest" />
+    <testcase name="ReLU/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1385" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.260" classname="MPS/OpDeviceFPTest" />
+    <testcase name="ReLU/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1385" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.261" classname="MPS/OpDeviceFPTest" />
+    <testcase name="ReLU/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1385" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.261" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELU/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1396" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.261" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELU/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1396" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.262" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELU/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1396" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.262" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUTanh/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1407" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.262" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUTanh/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1407" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.263" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUTanh/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1407" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.263" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUTanhLargeFiniteInputs/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1419" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:55.263" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUTanhLargeFiniteInputs/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1419" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:55.265" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUTanhLargeFiniteInputs/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1419" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:55.266" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUSigmoid/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1464" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.268" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUSigmoid/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1464" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.268" classname="MPS/OpDeviceFPTest" />
+    <testcase name="GELUSigmoid/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1464" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.269" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Sigmoid/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1476" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.269" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Sigmoid/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1476" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.269" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Sigmoid/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1476" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.269" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Swish/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1487" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.270" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Swish/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1487" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.270" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Swish/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1487" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.270" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Tanh/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1498" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.271" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Tanh/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1498" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.271" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Tanh/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1498" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.271" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TanhLargeFiniteInputs/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1511" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.272" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TanhLargeFiniteInputs/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1511" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.273" classname="MPS/OpDeviceFPTest" />
+    <testcase name="TanhLargeFiniteInputs/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1511" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.273" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Log/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1530" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.274" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Log/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1530" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.274" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Log/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1530" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.274" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LogLimits/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1546" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.275" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LogLimits/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1546" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.275" classname="MPS/OpDeviceFPTest" />
+    <testcase name="LogLimits/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1546" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.275" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1D/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1619" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.276" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1D/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1619" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.277" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1D/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1619" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.277" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DNoBias/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1637" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.278" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DNoBias/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1637" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.278" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DNoBias/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1637" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.278" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DPadding/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1654" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.279" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DPadding/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1654" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.279" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DPadding/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1654" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.280" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DStride/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.280" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DStride/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.280" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DStride/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1676" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.281" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DPaddingAndStride/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1692" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.282" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DPaddingAndStride/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1692" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.282" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DPaddingAndStride/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1692" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.282" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DDilation/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1726" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:55.283" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DDilation/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1726" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.284" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DDilation/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1726" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.284" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGELU/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1743" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.285" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGELU/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1743" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.285" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGELU/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1743" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.285" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBias/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1763" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.286" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBias/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1763" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.286" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBias/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1763" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.286" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBiasQuantized/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1788" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.287" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBiasQuantized/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1788" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.287" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroupNoBiasQuantized/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1788" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.288" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroup/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1828" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.288" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroup/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1828" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.288" classname="MPS/OpDeviceFPTest" />
+    <testcase name="Conv1DGroup/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1828" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.289" classname="MPS/OpDeviceFPTest" />
+    <testcase name="BiasAddGELU/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1858" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.289" classname="MPS/OpDeviceFPTest" />
+    <testcase name="BiasAddGELU/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1858" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.290" classname="MPS/OpDeviceFPTest" />
+    <testcase name="BiasAddGELU/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1858" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.290" classname="MPS/OpDeviceFPTest" />
+    <testcase name="BiasAddAxisGELU/float32" value_param="12-byte object &lt;02-00 00-00 00-00 00-00 AC-C5 27-37&gt;" file="tests/ops_test.cc" line="1873" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.290" classname="MPS/OpDeviceFPTest" />
+    <testcase name="BiasAddAxisGELU/float16" value_param="12-byte object &lt;02-00 00-00 04-00 00-00 0A-D7 23-3C&gt;" file="tests/ops_test.cc" line="1873" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="MPS/OpDeviceFPTest" />
+    <testcase name="BiasAddAxisGELU/bfloat16" value_param="12-byte object &lt;02-00 00-00 05-00 00-00 0A-D7 23-3D&gt;" file="tests/ops_test.cc" line="1873" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="MPS/OpDeviceFPTest" />
+  </testsuite>
+  <testsuite name="CPU/OpDeviceTest" tests="66" failures="0" disabled="0" skipped="0" errors="0" time="0.346" timestamp="2026-12-15T17:25:55.291">
+    <testcase name="Add/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="187" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="AddScalar/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="197" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="Mul/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="207" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="MulScalar/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="217" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="Sub/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="227" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="TileFirstDim/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="237" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="TileLastDim/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="246" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="TileMiddleDim/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="255" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="TileInPlaceIdentity/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="264" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="ConcatEmpty/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="278" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.291" classname="CPU/OpDeviceTest" />
+    <testcase name="ConcatSplitBatch/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="287" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="ConcatSplitTime/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="303" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="ConcatSplitDepth/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="319" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="ConcatSplitDepth3/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="335" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="ConcatSplitDepthEqualParts/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="354" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="SplitNoCopy/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="370" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="SplitNoCopyEqualParts/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="382" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="Mean/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="394" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherData1D/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="421" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherData1DIndex2D/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="431" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherData2D/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="441" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherData3D/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="451" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherVectorAlignedRows/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="461" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherData2DIndex2D/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="478" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherInDepthWith1DInput/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="488" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherInDepthWith2DInput/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="498" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GatherInTime/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="508" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="Transpose2D/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="518" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="Transpose2DInt16/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="533" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="Transpose3D/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="542" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="Transpose3DReverse/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="553" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="Transpose4DSwapMiddleDimensions/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="564" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GemmInt8/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="757" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="TopKVariableDepth/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="864" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="TopKChangeK/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="884" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="QuantizeINT8/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="1233" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="QuantizeINT8ZeroRow/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="1266" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="MultinomialDeterministicWithSetRandomSeed/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="1329" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="GumbelMaxDeterministicWithSetRandomSeed/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="1357" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.292" classname="CPU/OpDeviceTest" />
+    <testcase name="Min/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="1590" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.293" classname="CPU/OpDeviceTest" />
+    <testcase name="Max/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="1598" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.293" classname="CPU/OpDeviceTest" />
+    <testcase name="Pad1DReflect/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="2924" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.293" classname="CPU/OpDeviceTest" />
+    <testcase name="Pad1DReflectChannels/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="2932" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.293" classname="CPU/OpDeviceTest" />
+    <testcase name="Pad1DReflectSileroShape/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="2940" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.293" classname="CPU/OpDeviceTest" />
+    <testcase name="Pad1DReflectMatchesCpu/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="2990" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.293" classname="CPU/OpDeviceTest" />
+    <testcase name="LSTMCell/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3003" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.293" classname="CPU/OpDeviceTest" />
+    <testcase name="LSTMCellMatchesReference/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3068" status="run" result="completed" time="0.006" timestamp="2026-12-15T17:25:55.294" classname="CPU/OpDeviceTest" />
+    <testcase name="SnakeMatchesCpuAcrossBatchesAlphaLayoutsAndEmptyTime/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3128" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:55.300" classname="CPU/OpDeviceTest" />
+    <testcase name="SnakeMatchesCpuBeyondCappedGrid/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3147" status="run" result="completed" time="0.163" timestamp="2026-12-15T17:25:55.301" classname="CPU/OpDeviceTest" />
+    <testcase name="SnakeValidationLeavesOutputUntouched/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3161" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.465" classname="CPU/OpDeviceTest" />
+    <testcase name="MoeTopKParallelRoutingMatchesCpuAcrossWidthsAndTies/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3176" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.465" classname="CPU/OpDeviceTest" />
+    <testcase name="MoeTopKNonfiniteLogits/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3250" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.465" classname="CPU/OpDeviceTest" />
+    <testcase name="MoeTopKValidationAndEmptyRows/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3347" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.465" classname="CPU/OpDeviceTest" />
+    <testcase name="DequantizeFP8MatchesCpuAndValidatesMetadata/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3417" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.465" classname="CPU/OpDeviceTest" />
+    <testcase name="DequantizeFP8DecodesNaNCodes/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3437" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.465" classname="CPU/OpDeviceTest" />
+    <testcase name="ConvTranspose1DGemmSizedInputsMatchScalarAcrossGroupsAndBoundaryParameters/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3638" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.466" classname="CPU/OpDeviceTest" />
+    <testcase name="ConvTranspose1DGemmTimeTilesPreserveOverlapsAndBiasAcrossTileBoundary/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3648" status="run" result="completed" time="0.121" timestamp="2026-12-15T17:25:55.466" classname="CPU/OpDeviceTest" />
+    <testcase name="CausalDepthwiseConv1DMatchesCpuAndPreservesHistory/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3891" status="run" result="completed" time="0.009" timestamp="2026-12-15T17:25:55.587" classname="CPU/OpDeviceTest" />
+    <testcase name="CausalDepthwiseConv1DArbitraryChunksMatchPrefill/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3921" status="run" result="completed" time="0.002" timestamp="2026-12-15T17:25:55.597" classname="CPU/OpDeviceTest" />
+    <testcase name="CausalDepthwiseConv1DValidationDoesNotMutateHistoryOrOutput/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3955" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.599" classname="CPU/OpDeviceTest" />
+    <testcase name="GatedDeltaNetMatchesCpuAcrossBatchesHeadsAndKeySpecializations/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="3979" status="run" result="completed" time="0.038" timestamp="2026-12-15T17:25:55.599" classname="CPU/OpDeviceTest" />
+    <testcase name="GatedDeltaNetSingleStepsMatchPrefill/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="4006" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.638" classname="CPU/OpDeviceTest" />
+    <testcase name="GatedDeltaNetValidationPreservesState/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="4038" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.638" classname="CPU/OpDeviceTest" />
+    <testcase name="ConvTranspose1DMatchesScalarAcrossParameters/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="4061" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.638" classname="CPU/OpDeviceTest" />
+    <testcase name="ConvTranspose1DBoundaryCases/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="4073" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.638" classname="CPU/OpDeviceTest" />
+    <testcase name="ConvTranspose1DValidationPreservesOutput/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/ops_test.cc" line="4092" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.638" classname="CPU/OpDeviceTest" />
+  </testsuite>
+  <testsuite name="MPS/OpDeviceTest" tests="66" failures="0" disabled="0" skipped="17" errors="0" time="0.023" timestamp="2026-12-15T17:25:55.638">
+    <testcase name="Add/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="187" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.638" classname="MPS/OpDeviceTest" />
+    <testcase name="AddScalar/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="197" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.639" classname="MPS/OpDeviceTest" />
+    <testcase name="Mul/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="207" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.639" classname="MPS/OpDeviceTest" />
+    <testcase name="MulScalar/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="217" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.639" classname="MPS/OpDeviceTest" />
+    <testcase name="Sub/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="227" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.640" classname="MPS/OpDeviceTest" />
+    <testcase name="TileFirstDim/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="237" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.640" classname="MPS/OpDeviceTest" />
+    <testcase name="TileLastDim/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="246" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.640" classname="MPS/OpDeviceTest" />
+    <testcase name="TileMiddleDim/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="255" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.640" classname="MPS/OpDeviceTest" />
+    <testcase name="TileInPlaceIdentity/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="264" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.640" classname="MPS/OpDeviceTest" />
+    <testcase name="ConcatEmpty/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="278" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.640" classname="MPS/OpDeviceTest" />
+    <testcase name="ConcatSplitBatch/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="287" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.641" classname="MPS/OpDeviceTest" />
+    <testcase name="ConcatSplitTime/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="303" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.641" classname="MPS/OpDeviceTest" />
+    <testcase name="ConcatSplitDepth/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="319" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.642" classname="MPS/OpDeviceTest" />
+    <testcase name="ConcatSplitDepth3/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="335" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.643" classname="MPS/OpDeviceTest" />
+    <testcase name="ConcatSplitDepthEqualParts/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="354" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.643" classname="MPS/OpDeviceTest" />
+    <testcase name="SplitNoCopy/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="370" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.644" classname="MPS/OpDeviceTest" />
+    <testcase name="SplitNoCopyEqualParts/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="382" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.644" classname="MPS/OpDeviceTest" />
+    <testcase name="Mean/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="394" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.644" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherData1D/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="421" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.645" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherData1DIndex2D/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="431" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.645" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherData2D/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="441" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.645" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherData3D/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="451" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.645" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherVectorAlignedRows/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="461" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.646" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherData2DIndex2D/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="478" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.646" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherInDepthWith1DInput/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="488" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.646" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherInDepthWith2DInput/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="498" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.646" classname="MPS/OpDeviceTest" />
+    <testcase name="GatherInTime/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="508" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.647" classname="MPS/OpDeviceTest" />
+    <testcase name="Transpose2D/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="518" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.647" classname="MPS/OpDeviceTest" />
+    <testcase name="Transpose2DInt16/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="533" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.648" classname="MPS/OpDeviceTest" />
+    <testcase name="Transpose3D/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="542" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.648" classname="MPS/OpDeviceTest" />
+    <testcase name="Transpose3DReverse/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="553" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.648" classname="MPS/OpDeviceTest" />
+    <testcase name="Transpose4DSwapMiddleDimensions/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="564" status="run" result="completed" time="0.001" timestamp="2026-12-15T17:25:55.648" classname="MPS/OpDeviceTest" />
+    <testcase name="GemmInt8/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="757" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.649" classname="MPS/OpDeviceTest" />
+    <testcase name="TopKVariableDepth/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="864" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.649" classname="MPS/OpDeviceTest" />
+    <testcase name="TopKChangeK/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="884" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.650" classname="MPS/OpDeviceTest" />
+    <testcase name="QuantizeINT8/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="1233" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.650" classname="MPS/OpDeviceTest" />
+    <testcase name="QuantizeINT8ZeroRow/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="1266" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.651" classname="MPS/OpDeviceTest" />
+    <testcase name="MultinomialDeterministicWithSetRandomSeed/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="1329" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.651" classname="MPS/OpDeviceTest" />
+    <testcase name="GumbelMaxDeterministicWithSetRandomSeed/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="1357" status="run" result="completed" time="0.002" timestamp="2026-12-15T17:25:55.652" classname="MPS/OpDeviceTest" />
+    <testcase name="Min/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="1590" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.655" classname="MPS/OpDeviceTest" />
+    <testcase name="Max/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="1598" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.655" classname="MPS/OpDeviceTest" />
+    <testcase name="Pad1DReflect/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="2924" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.655" classname="MPS/OpDeviceTest" />
+    <testcase name="Pad1DReflectChannels/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="2932" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.656" classname="MPS/OpDeviceTest" />
+    <testcase name="Pad1DReflectSileroShape/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="2940" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.658" classname="MPS/OpDeviceTest" />
+    <testcase name="Pad1DReflectMatchesCpu/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="2990" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.658" classname="MPS/OpDeviceTest" />
+    <testcase name="LSTMCell/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3003" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.658" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3006&#x0A;LSTMCell is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3006
+LSTMCell is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="LSTMCellMatchesReference/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3068" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.659" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3071&#x0A;LSTMCell is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3071
+LSTMCell is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="SnakeMatchesCpuAcrossBatchesAlphaLayoutsAndEmptyTime/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3128" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.659" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3131&#x0A;Snake is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3131
+Snake is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="SnakeMatchesCpuBeyondCappedGrid/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3147" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.659" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3150&#x0A;Snake is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3150
+Snake is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="SnakeValidationLeavesOutputUntouched/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3161" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.659" classname="MPS/OpDeviceTest" />
+    <testcase name="MoeTopKParallelRoutingMatchesCpuAcrossWidthsAndTies/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3176" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3179&#x0A;MoeTopK is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3179
+MoeTopK is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="MoeTopKNonfiniteLogits/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3250" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3253&#x0A;MoeTopK is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3253
+MoeTopK is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="MoeTopKValidationAndEmptyRows/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3347" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3350&#x0A;MoeTopK is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3350
+MoeTopK is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="DequantizeFP8MatchesCpuAndValidatesMetadata/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3417" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3420&#x0A;DequantizeFP8 is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3420
+DequantizeFP8 is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="DequantizeFP8DecodesNaNCodes/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3437" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3440&#x0A;DequantizeFP8 is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3440
+DequantizeFP8 is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="ConvTranspose1DGemmSizedInputsMatchScalarAcrossGroupsAndBoundaryParameters/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3638" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3641&#x0A;ConvTranspose1D is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3641
+ConvTranspose1D is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="ConvTranspose1DGemmTimeTilesPreserveOverlapsAndBiasAcrossTileBoundary/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3648" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3651&#x0A;ConvTranspose1D is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3651
+ConvTranspose1D is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="CausalDepthwiseConv1DMatchesCpuAndPreservesHistory/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3891" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3894&#x0A;CausalDepthwiseConv1D is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3894
+CausalDepthwiseConv1D is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="CausalDepthwiseConv1DArbitraryChunksMatchPrefill/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3921" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3924&#x0A;CausalDepthwiseConv1D is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3924
+CausalDepthwiseConv1D is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="CausalDepthwiseConv1DValidationDoesNotMutateHistoryOrOutput/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3955" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest" />
+    <testcase name="GatedDeltaNetMatchesCpuAcrossBatchesHeadsAndKeySpecializations/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="3979" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.660" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:3982&#x0A;GatedDeltaNet is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:3982
+GatedDeltaNet is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="GatedDeltaNetSingleStepsMatchPrefill/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="4006" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.661" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:4009&#x0A;GatedDeltaNet is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:4009
+GatedDeltaNet is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="GatedDeltaNetValidationPreservesState/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="4038" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.661" classname="MPS/OpDeviceTest" />
+    <testcase name="ConvTranspose1DMatchesScalarAcrossParameters/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="4061" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.661" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:4064&#x0A;ConvTranspose1D is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:4064
+ConvTranspose1D is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="ConvTranspose1DBoundaryCases/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="4073" status="run" result="skipped" time="0." timestamp="2026-12-15T17:25:55.661" classname="MPS/OpDeviceTest">
+      <skipped message="tests/ops_test.cc:4076&#x0A;ConvTranspose1D is not implemented for MPS.&#x0A;"><![CDATA[tests/ops_test.cc:4076
+ConvTranspose1D is not implemented for MPS.
+]]></skipped>
+    </testcase>
+    <testcase name="ConvTranspose1DValidationPreservesOutput/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/ops_test.cc" line="4092" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.661" classname="MPS/OpDeviceTest" />
+  </testsuite>
+  <testsuite name="CPU/PrimitiveTest" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:55.662">
+    <testcase name="AttentionWindowMask/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="10" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+    <testcase name="BidirectionalWindowAndPadding/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="48" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+    <testcase name="MergedAttentionMaskKeepsSeparateRanges/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="73" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+    <testcase name="StridedFill/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="95" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+    <testcase name="IndexedFill/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="103" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+    <testcase name="LogSumExp/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="120" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+    <testcase name="PenalizePreviousTokens/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="128" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+    <testcase name="IntegerPrimitives/0" value_param="4-byte object &lt;00-00 00-00&gt;" file="tests/primitives_test.cc" line="185" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.662" classname="CPU/PrimitiveTest" />
+  </testsuite>
+  <testsuite name="MPS/PrimitiveTest" tests="8" failures="0" disabled="0" skipped="0" errors="0" time="0.029" timestamp="2026-12-15T17:25:55.662">
+    <testcase name="AttentionWindowMask/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="10" status="run" result="completed" time="0.024" timestamp="2026-12-15T17:25:55.662" classname="MPS/PrimitiveTest" />
+    <testcase name="BidirectionalWindowAndPadding/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="48" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.686" classname="MPS/PrimitiveTest" />
+    <testcase name="MergedAttentionMaskKeepsSeparateRanges/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="73" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.687" classname="MPS/PrimitiveTest" />
+    <testcase name="StridedFill/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="95" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.687" classname="MPS/PrimitiveTest" />
+    <testcase name="IndexedFill/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="103" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.687" classname="MPS/PrimitiveTest" />
+    <testcase name="LogSumExp/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="120" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.688" classname="MPS/PrimitiveTest" />
+    <testcase name="PenalizePreviousTokens/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="128" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:55.688" classname="MPS/PrimitiveTest" />
+    <testcase name="IntegerPrimitives/0" value_param="4-byte object &lt;02-00 00-00&gt;" file="tests/primitives_test.cc" line="185" status="run" result="completed" time="0.003" timestamp="2026-12-15T17:25:55.688" classname="MPS/PrimitiveTest" />
+  </testsuite>
+  <testsuite name="TranslatorTest/ModelVariantTest" tests="5" failures="0" disabled="0" skipped="0" errors="0" time="0.278" timestamp="2026-12-15T17:25:55.691">
+    <testcase name="Transliteration/v1_aren_transliteration" value_param="(&quot;v1/aren-transliteration&quot;, 4-byte object &lt;00-00 00-00&gt;)" file="tests/translator_test.cc" line="53" status="run" result="completed" time="0.054" timestamp="2026-12-15T17:25:55.691" classname="TranslatorTest/ModelVariantTest" />
+    <testcase name="Transliteration/v1_aren_transliteration_i16" value_param="(&quot;v1/aren-transliteration-i16&quot;, 4-byte object &lt;02-00 00-00&gt;)" file="tests/translator_test.cc" line="53" status="run" result="completed" time="0.054" timestamp="2026-12-15T17:25:55.746" classname="TranslatorTest/ModelVariantTest" />
+    <testcase name="Transliteration/v2_aren_transliteration" value_param="(&quot;v2/aren-transliteration&quot;, 4-byte object &lt;00-00 00-00&gt;)" file="tests/translator_test.cc" line="53" status="run" result="completed" time="0.054" timestamp="2026-12-15T17:25:55.800" classname="TranslatorTest/ModelVariantTest" />
+    <testcase name="Transliteration/v2_aren_transliteration_i16" value_param="(&quot;v2/aren-transliteration-i16&quot;, 4-byte object &lt;02-00 00-00&gt;)" file="tests/translator_test.cc" line="53" status="run" result="completed" time="0.058" timestamp="2026-12-15T17:25:55.854" classname="TranslatorTest/ModelVariantTest" />
+    <testcase name="Transliteration/v2_aren_transliteration_i8" value_param="(&quot;v2/aren-transliteration-i8&quot;, 4-byte object &lt;01-00 00-00&gt;)" file="tests/translator_test.cc" line="53" status="run" result="completed" time="0.057" timestamp="2026-12-15T17:25:55.913" classname="TranslatorTest/ModelVariantTest" />
+  </testsuite>
+  <testsuite name="TranslatorTest/SearchVariantTest" tests="36" failures="0" disabled="0" skipped="0" errors="0" time="0.368" timestamp="2026-12-15T17:25:55.970">
+    <testcase name="SetMaxDecodingLength/GreedySearch" value_param="1" file="tests/translator_test.cc" line="133" status="run" result="completed" time="0.006" timestamp="2026-12-15T17:25:55.970" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SetMaxDecodingLength/BeamSearch" value_param="4" file="tests/translator_test.cc" line="133" status="run" result="completed" time="0.007" timestamp="2026-12-15T17:25:55.977" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SetMinDecodingLength/GreedySearch" value_param="1" file="tests/translator_test.cc" line="143" status="run" result="completed" time="0.008" timestamp="2026-12-15T17:25:55.984" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SetMinDecodingLength/BeamSearch" value_param="4" file="tests/translator_test.cc" line="143" status="run" result="completed" time="0.013" timestamp="2026-12-15T17:25:55.992" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SetMaxInputLength/GreedySearch" value_param="1" file="tests/translator_test.cc" line="153" status="run" result="completed" time="0.006" timestamp="2026-12-15T17:25:56.006" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SetMaxInputLength/BeamSearch" value_param="4" file="tests/translator_test.cc" line="153" status="run" result="completed" time="0.008" timestamp="2026-12-15T17:25:56.012" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnAllHypotheses/GreedySearch" value_param="1" file="tests/translator_test.cc" line="175" status="run" result="completed" time="0.007" timestamp="2026-12-15T17:25:56.021" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnAllHypotheses/BeamSearch" value_param="4" file="tests/translator_test.cc" line="175" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:56.029" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnAttention/GreedySearch" value_param="1" file="tests/translator_test.cc" line="186" status="run" result="completed" time="0.01" timestamp="2026-12-15T17:25:56.042" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnAttention/BeamSearch" value_param="4" file="tests/translator_test.cc" line="186" status="run" result="completed" time="0.014" timestamp="2026-12-15T17:25:56.052" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnAttentionWithPrefix/GreedySearch" value_param="1" file="tests/translator_test.cc" line="215" status="run" result="completed" time="0.007" timestamp="2026-12-15T17:25:56.066" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnAttentionWithPrefix/BeamSearch" value_param="4" file="tests/translator_test.cc" line="215" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:56.074" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnEndToken/GreedySearch" value_param="1" file="tests/translator_test.cc" line="233" status="run" result="completed" time="0.007" timestamp="2026-12-15T17:25:56.087" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReturnEndToken/BeamSearch" value_param="4" file="tests/translator_test.cc" line="233" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:56.094" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="TranslateWithPrefix/GreedySearch" value_param="1" file="tests/translator_test.cc" line="245" status="run" result="completed" time="0.008" timestamp="2026-12-15T17:25:56.107" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="TranslateWithPrefix/BeamSearch" value_param="4" file="tests/translator_test.cc" line="245" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:56.115" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="TranslateBatch/GreedySearch" value_param="1" file="tests/translator_test.cc" line="265" status="run" result="completed" time="0.01" timestamp="2026-12-15T17:25:56.127" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="TranslateBatch/BeamSearch" value_param="4" file="tests/translator_test.cc" line="265" status="run" result="completed" time="0.014" timestamp="2026-12-15T17:25:56.138" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SuppressSequences/GreedySearch" value_param="1" file="tests/translator_test.cc" line="283" status="run" result="completed" time="0.007" timestamp="2026-12-15T17:25:56.152" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SuppressSequences/BeamSearch" value_param="4" file="tests/translator_test.cc" line="283" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:56.160" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SuppressSequenceOOV/GreedySearch" value_param="1" file="tests/translator_test.cc" line="295" status="run" result="completed" time="0.004" timestamp="2026-12-15T17:25:56.172" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="SuppressSequenceOOV/BeamSearch" value_param="4" file="tests/translator_test.cc" line="295" status="run" result="completed" time="0.004" timestamp="2026-12-15T17:25:56.177" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="EndToken/GreedySearch" value_param="1" file="tests/translator_test.cc" line="305" status="run" result="completed" time="0.006" timestamp="2026-12-15T17:25:56.181" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="EndToken/BeamSearch" value_param="4" file="tests/translator_test.cc" line="305" status="run" result="completed" time="0.009" timestamp="2026-12-15T17:25:56.187" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="EndTokenOOV/GreedySearch" value_param="1" file="tests/translator_test.cc" line="317" status="run" result="completed" time="0.004" timestamp="2026-12-15T17:25:56.197" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="EndTokenOOV/BeamSearch" value_param="4" file="tests/translator_test.cc" line="317" status="run" result="completed" time="0.004" timestamp="2026-12-15T17:25:56.201" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReplaceUnknowns/GreedySearch" value_param="1" file="tests/translator_test.cc" line="327" status="run" result="completed" time="0.007" timestamp="2026-12-15T17:25:56.205" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="ReplaceUnknowns/BeamSearch" value_param="4" file="tests/translator_test.cc" line="327" status="run" result="completed" time="0.012" timestamp="2026-12-15T17:25:56.213" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="RepetitionPenalty/GreedySearch" value_param="1" file="tests/translator_test.cc" line="341" status="run" result="completed" time="0.008" timestamp="2026-12-15T17:25:56.226" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="RepetitionPenalty/BeamSearch" value_param="4" file="tests/translator_test.cc" line="341" status="run" result="completed" time="0.015" timestamp="2026-12-15T17:25:56.234" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="NoRepeatNgram/GreedySearch" value_param="1" file="tests/translator_test.cc" line="353" status="run" result="completed" time="0.01" timestamp="2026-12-15T17:25:56.250" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="NoRepeatNgram/BeamSearch" value_param="4" file="tests/translator_test.cc" line="353" status="run" result="completed" time="0.019" timestamp="2026-12-15T17:25:56.260" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="NormalizeScores/GreedySearch" value_param="1" file="tests/translator_test.cc" line="388" status="run" result="completed" time="0.011" timestamp="2026-12-15T17:25:56.280" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="NormalizeScores/BeamSearch" value_param="4" file="tests/translator_test.cc" line="388" status="run" result="completed" time="0.019" timestamp="2026-12-15T17:25:56.291" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="NormalizeScoresNoEos/GreedySearch" value_param="1" file="tests/translator_test.cc" line="394" status="run" result="completed" time="0.01" timestamp="2026-12-15T17:25:56.311" classname="TranslatorTest/SearchVariantTest" />
+    <testcase name="NormalizeScoresNoEos/BeamSearch" value_param="4" file="tests/translator_test.cc" line="394" status="run" result="completed" time="0.016" timestamp="2026-12-15T17:25:56.322" classname="TranslatorTest/SearchVariantTest" />
+  </testsuite>
+  <testsuite name="CPU/BiasedDecodingDeviceFPTest" tests="6" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-15T17:25:56.339">
+    <testcase name="OneBatchOneBeam/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 00-00 00-00&gt;" file="tests/translator_test.cc" line="541" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:56.339" classname="CPU/BiasedDecodingDeviceFPTest" />
+    <testcase name="TwoBatchesTwoBeams/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 00-00 00-00&gt;" file="tests/translator_test.cc" line="575" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:56.339" classname="CPU/BiasedDecodingDeviceFPTest" />
+    <testcase name="BeamDiverged/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 00-00 00-00&gt;" file="tests/translator_test.cc" line="625" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:56.339" classname="CPU/BiasedDecodingDeviceFPTest" />
+    <testcase name="TimeStepPastPrefix/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 00-00 00-00&gt;" file="tests/translator_test.cc" line="653" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:56.339" classname="CPU/BiasedDecodingDeviceFPTest" />
+    <testcase name="NonZeroTimestepBias/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 00-00 00-00&gt;" file="tests/translator_test.cc" line="681" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:56.339" classname="CPU/BiasedDecodingDeviceFPTest" />
+    <testcase name="NonZeroTimestepDiverge/float32" value_param="12-byte object &lt;00-00 00-00 00-00 00-00 00-00 00-00&gt;" file="tests/translator_test.cc" line="714" status="run" result="completed" time="0." timestamp="2026-12-15T17:25:56.339" classname="CPU/BiasedDecodingDeviceFPTest" />
+  </testsuite>
+</testsuites>

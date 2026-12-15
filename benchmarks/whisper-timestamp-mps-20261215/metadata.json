@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-15",
+  "hardware": {
+    "chip": "Apple M1",
+    "gpu_cores": 7,
+    "unified_memory_gib": 8,
+    "os": "macOS 27.0.1 (26A434)"
+  },
+  "settings": {
+    "device": "mps",
+    "replicas": 1,
+    "cpu_threads": 4,
+    "flash_attention": false,
+    "max_length": 256,
+    "suppress_tokens": [
+      -1
+    ],
+    "sampling_topk": 1,
+    "timestamp_prompt": [
+      50257
+    ],
+    "no_timestamp_prompt": [
+      50257,
+      50362
+    ],
+    "profile": true
+  },
+  "model": {
+    "id": "Systran/faster-whisper-small.en",
+    "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+    "model_bin_sha256": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a"
+  },
+  "feature_sha256": "ebc8d817b815f348aed3811055ef5ecb76b323afec2b7b0e8ed5ea88899610eb",
+  "validation": {
+    "native_passed": 651,
+    "native_skipped": 33,
+    "python_cases_per_version": 36,
+    "transformers_versions": [
+      "4.57.6",
+      "5.24.0"
+    ],
+    "extension": "Reused ABI-compatible CPython 3.11 extension; public model/storage/pool headers and python/cpp unchanged from its source 54de12f9 to baseline 513676e5. Both native libraries freshly built."
+  },
+  "baseline": {
+    "head": "513676e53754035f25ef38b45220a7d583004878",
+    "library_sha256": "f9e409bc270ed14fcfccacc733de778a840a164ff8be4a14da132e252bad23af",
+    "cmake_settings": {
+      "BUILD_TESTS": "OFF",
+      "CMAKE_BUILD_TYPE": "Release",
+      "OPENMP_RUNTIME": "NONE",
+      "WITH_ACCELERATE": "ON",
+      "WITH_DNNL": "OFF",
+      "WITH_MKL": "OFF",
+      "WITH_MPS": "ON",
+      "WITH_OPENBLAS": "OFF",
+      "WITH_RUY": "ON"
+    },
+    "dependencies": [
+      "8a494eb1e158ec2050e5f699a504fbc9b896a43b third_party/cpu_features (v0.4.1-122-g8a494eb)",
+      "-bbe579a9e3beb6ea6626d9227ec32d0dae119a49 third_party/cutlass",
+      "-44380e5a44706ab7347f400698c703eb2a196202 third_party/cxxopts",
+      " f8d7d77c06936315286eb55f8de22cd23c188571 third_party/googletest (release-1.8.0-3335-gf8d7d77c)",
+      " 922de128296c181e812eba5a1038898e04b51253 third_party/ruy (922de12)",
+      " 27cb4c76708608465c413f6d0e6b8d99a4d84302 third_party/spdlog (v1.2.1-2416-g27cb4c76)",
+      "-b5fe509fd11a925f90d6495176707cc1184eed9d third_party/thrust"
+    ]
+  },
+  "candidate": {
+    "head": "eed6c2ae20f24953e0fe4b64084c83a36bc95154",
+    "library_sha256": "ae5c2422a409a8d2d93bce54ca41db60041eb2079b826324a3f0fd203657a43b",
+    "cmake_settings": {
+      "BUILD_TESTS": "ON",
+      "CMAKE_BUILD_TYPE": "Release",
+      "OPENMP_RUNTIME": "NONE",
+      "WITH_ACCELERATE": "ON",
+      "WITH_DNNL": "OFF",
+      "WITH_MKL": "OFF",
+      "WITH_MPS": "ON",
+      "WITH_OPENBLAS": "OFF",
+      "WITH_RUY": "ON"
+    },
+    "dependencies": [
+      "8a494eb1e158ec2050e5f699a504fbc9b896a43b third_party/cpu_features (v0.4.1-122-g8a494eb)",
+      "-bbe579a9e3beb6ea6626d9227ec32d0dae119a49 third_party/cutlass",
+      "-44380e5a44706ab7347f400698c703eb2a196202 third_party/cxxopts",
+      " f8d7d77c06936315286eb55f8de22cd23c188571 third_party/googletest (release-1.8.0-3335-gf8d7d77c)",
+      " 922de128296c181e812eba5a1038898e04b51253 third_party/ruy (922de12)",
+      " 27cb4c76708608465c413f6d0e6b8d99a4d84302 third_party/spdlog (v1.2.1-2416-g27cb4c76)",
+      "-b5fe509fd11a925f90d6495176707cc1184eed9d third_party/thrust"
+    ]
+  },
+  "compiler": "Apple clang version 17.0.0 (clang-1700.6.4.2)"
+}
